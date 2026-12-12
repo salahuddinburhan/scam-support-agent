@@ -1,0 +1,60 @@
+{
+  "setup_successes": 6,
+  "mode": "mock",
+  "cases": [
+    {
+      "case": 1,
+      "type": "wants_human",
+      "expected_language": "manglish",
+      "first_reply_language": "manglish",
+      "received_hint": "manglish",
+      "ordinary_language_selection": "en",
+      "audit_turn_languages": [
+        "manglish"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-05"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 2,
+      "type": "victim_pending",
+      "expected_language": "manglish",
+      "first_reply_language": "manglish",
+      "received_hint": "manglish",
+      "ordinary_language_selection": "en",
+      "audit_turn_languages": [
+        "manglish"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-09"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P1"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": true
+    }
+  ],
+  "first_match_counts": {
+    "manglish": 2
+  },
+  "audit": {
+    "ok": true
+  }
+}

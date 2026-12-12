@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>SelamatPay | Evaluation explorer</title>
+<style>
+:root{color-scheme:light;font:16px/1.6 system-ui,sans-serif;background:#f6f7f5;color:#18312b}
+body{margin:0}main{max-width:64rem;margin:auto;padding:clamp(1.25rem,5vw,4rem)}
+header{max-width:45rem;border-bottom:1px solid #bfcfc5;padding-bottom:1rem;margin-bottom:1.75rem}
+h1{font-size:clamp(2rem,6vw,3.7rem);letter-spacing:-.055em;line-height:1.05;margin:0 0 .65rem}
+h2{font-size:1.4rem;margin:.25rem 0 .5rem}p{margin:.35rem 0 .9rem}
+select{font:inherit;color:inherit;background:white;padding:.35rem .65rem;border:1px solid #6a8274;border-radius:.3rem}
+a{color:#176044}a:focus-visible,select:focus-visible{outline:3px solid #136e51;outline-offset:3px}
+section{background:white;padding:1.25rem;border:1px solid #c9d7ce;border-radius:.65rem;margin:1.2rem 0}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid #dce4df;padding:.55rem .45rem;vertical-align:top}
+thead th{font-size:.875rem;color:#3c5547}tbody th{font-weight:550}
+caption{text-align:left;font-weight:700;padding:.35rem}td:last-child,thead th:last-child{text-align:right}
+small{color:#3c5547}footer{margin-top:1.5rem}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Evaluation explorer</h1>
+<p>Compare the saved SelamatPay Shadow runs and the offline CR-001 fixture decisions. All figures are sanitised aggregates.</p></header>
+<label for="view">Evidence view</label>
+<select id="view">
+<option value="practice">Public practice sets</option>
+<option value="threshold">CR-001 threshold comparison</option>
+</select>
+<section aria-live="polite">
+<h2 id="heading">Public practice sets</h2>
+<table><thead><tr><th scope="col">Measure</th><th scope="col" id="left">Practice 1</th><th scope="col" id="right">Practice 2</th></tr></thead>
+<tbody id="metrics"></tbody></table>
+<p id="limits"></p>
+<a id="source" href="../../evaluation/phase4b4/README.md">Open evidence</a>
+</section>
+<section id="runtime" hidden><h2>Local agent status</h2><button type="button" id="refresh">Refresh</button> <span id="runtime-state" role="status"></span><p id="runtime-stages"></p></section>
+<noscript>Enable local JavaScript for the comparison or open the <a href="../../evaluation/phase4b4/README.md">public report</a> and <a href="../../evaluation/cr001/README.md">CR-001 report</a>.</noscript>
+<footer><small>Local read-only prototype. This page has no access to the simulator, customer accounts or financial controls.</small></footer>
+</main>
+<script>
+const views = {
+    practice: {
+        title: 'Public practice sets',
+        labels: ['Practice 1', 'Practice 2'],
+        data: [
+            ['Cases completed', '60 / 60', '60 / 60'],
+            ['Completed masked investigations', '18', '11'],
+            ['Confirmed and answered simulated handovers', '60', '60'],
+            ['First replies within five seconds', '60 / 60', '60 / 60'],
+            ['First reply matched stated language', '45 / 60', '51 / 60'],
+        ],
+        limits: 'Public outcome labels were unavailable. Answered handovers do not establish resolution.',
+        source: '../../evaluation/phase4b4/README.md',
+    },
+    threshold: {
+        title: 'CR-001 threshold comparison',
+        labels: ['Baseline 0.85', 'Candidate 0.80'],
+        data: [
+            ['Paired authored fixtures', '34', '34'],
+            ['Eligible ordinary A-04 in fixtures', '2', '7'],
+            ['Confidence-only review routes', '7', '2'],
+            ['Mandatory handover fixtures', '6', '6'],
+            ['Remote operations attempted', '0', '0'],
+        ],
+        limits: 'The eligibility difference is hypothetical. No protection, harm, or labour saving was measured.',
+        source: '../../evaluation/cr001/README.md',
+    },
+};
+const selector = document.getElementById('view');
+function render() {
+    const view = views[selector.value];
+    document.getElementById('heading').textContent = view.title;
+    document.getElementById('left').textContent = view.labels[0];
+    document.getElementById('right').textContent = view.labels[1];
+    const table = document.getElementById('metrics');
+    table.replaceChildren();
+    for (const [metric, left, right] of view.data) {
+        const row = document.createElement('tr');
+        const label = document.createElement('th');
+        label.scope = 'row';
+        label.textContent = metric;
+        row.append(label);
+        for (const value of [left, right]) {
+            const cell = document.createElement('td');
+            cell.textContent = value;
+            row.append(cell);
+        }
+        table.append(row);
+    }
+    document.getElementById('limits').textContent = view.limits;
+    document.getElementById('source').href = view.source;
+}
+if (typeof location !== 'undefined' && location.protocol === 'http:') {
+    const runtime = document.getElementById('runtime');
+    const refresh = document.getElementById('refresh');
+    const runtimeState = document.getElementById('runtime-state');
+    const stageList = document.getElementById('runtime-stages');
+    runtime.hidden = false;
+    const refreshStatus = async () => {
+        refresh.disabled = true;
+        runtimeState.textContent = 'Checking…';
+        stageList.textContent = '';
+        try {
+            const response = await fetch('/status', {cache: 'no-store'});
+            if (!response.ok) throw new Error('status unavailable');
+            const status = await response.json();
+            runtimeState.textContent = 'Policy ' + status.policy_version +
+                (status.audit_ok ? ' · Audit intact' : ' · Audit verification failed');
+            stageList.textContent = Object.entries(status.stages)
+                .map(([action, stage]) => action + ' ' + stage).join(' · ');
+        } catch {
+            runtimeState.textContent = 'Agent status unavailable. Check the local agent and settings, then retry.';
+        } finally {
+            refresh.disabled = false;
+        }
+    };
+    refresh.addEventListener('click', refreshStatus);
+    refreshStatus();
+}
+selector.addEventListener('change', render);
+render();
+</script>
+</body>
+</html>

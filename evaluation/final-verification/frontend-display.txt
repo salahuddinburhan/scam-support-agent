@@ -1,0 +1,2 @@
+Both views render verified aggregate values and the CR-001 evidence link.
+Connected display handles success, failure and recovery without stale stages.

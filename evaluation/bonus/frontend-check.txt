@@ -1,0 +1,1 @@
+Both views render verified aggregate values and the CR-001 evidence link.

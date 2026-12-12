@@ -1,0 +1,711 @@
+{
+  "candidate_count": 172,
+  "credential_checks": [
+    "MODEL_API_KEY",
+    "SIM_TOKEN"
+  ],
+  "findings": {
+    "tests/test_fictional_pilot.py": [
+      "openai-key"
+    ]
+  },
+  "index_paths": 0,
+  "head_exists": false,
+  "present_ignored_paths": [
+    ".capstone_api",
+    ".capstone_api_receipts",
+    ".env",
+    ".venv",
+    "selamatpay-sim-image.tar"
+  ],
+  "candidates": [
+    {
+      "path": ".env.example",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": ".gitattributes",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": ".gitignore",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "AGENTS.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "ASSIGNMENT_README.md",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "CLAUDE.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "GITHUB_GUIDE.md",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "GRADING_CRITERIA_STUDENT.md",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "README.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "agent_skeleton/README.md",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/agent.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/audit.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/audit_checkpoint.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/budget.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/config.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/conversation.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/execution.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/fictional_pilot.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/gateway.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/governance.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/investigation.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/live_triage.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/model.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/policy/v1.yaml",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/policy_engine.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/preflight_cases.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/preflight_openai.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/privacy.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/replies.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/risk.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/service.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/state.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/tools.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/verification.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "agent_skeleton/verify_chain.py",
+      "classification": "review_student_changes_and_lecturer_scaffold_attribution"
+    },
+    {
+      "path": "baseline_agent.py",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "capstone4_user_requirements.docx",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "docker-compose.yml",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "docs/interfaces.md",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "docs/submission/ARCHITECTURE.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/ASSESSMENT.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/ATTRIBUTION.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/AUDIT.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/BONUS.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/CHECKLIST.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/DEMO.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/EVALUATION.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/PUBLICATION.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/TIME_SAVED.md",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/audit-demo-results.txt",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "docs/submission/evidence.html",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "evaluation/bonus/frontend-check.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/bonus/reviewer-fixture-results.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/cr001/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/cr001/results.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-closure/audit-cli.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-closure/manglish-after.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-closure/manglish-before.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/audit-cli.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/cr001-practice.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/frontend-display.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/language.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/screenshot-results.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/screenshots/authored-blank.png",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/screenshots/authored-conflict.png",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/screenshots/authored-instruction.png",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/final-verification/screenshots/authored-receipt.png",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/official-preflight/setup.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/regression.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-after-10.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-after-100.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-after-200.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-after-50.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-before-200.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-client-timeout.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/load-overload.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/public-contract.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/regression.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/remediation/security-after.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/security.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/simulator.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/synthetic-10.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/synthetic-100.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/synthetic-200.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/synthetic-50.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4a/synthetic-timeout.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b1/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b1/pilot.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/confusion.csv",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/dataset.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/live.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/metrics.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/prompt-v1.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/prompt-v2.txt",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b2/protocol.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/privacy.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/regression-protocol.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/regression-report.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/smoke.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/targeted-regression-cost.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b3/targeted-regression.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/README.md",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/metrics.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/practice1-model.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/practice1.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/practice2-model.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/practice2.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/public-corroboration.json",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/read-fault-model.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "evaluation/phase4b4/read-fault.jsonl",
+      "classification": "review_sanitised_evidence_before_release"
+    },
+    {
+      "path": "implementation_plan/00_PROJECT_OVERVIEW.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/01_REQUIREMENTS_ANALYSIS.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/02_CONFIRMED_DECISIONS.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/03_SYSTEM_ARCHITECTURE.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/04_BUSINESS_POLICY.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/05_SECURITY_AND_PRIVACY.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/06_IMPLEMENTATION_PHASES.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/07_TESTING_STRATEGY.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/08_CR001_EXPERIMENT.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/09_GRADING_TRACEABILITY.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/10_PROGRESS_TRACKER.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/11_DECISION_LOG.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/12_PHASE3_CLOSURE_SPRINT.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/13_DOCUMENT_GROUNDED_RESOLUTIONS.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/14_PHASE4B_PREFLIGHT.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "implementation_plan/15_REQUIREMENT_COMPLETION.md",
+      "classification": "withhold_internal_working_docs_until_release_review"
+    },
+    {
+      "path": "run_cases.py",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "scripts/audit_submission_demo.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/check_publication.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/check_submission_frontend.cjs",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/compare_cr001.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/corroborate_controlled_practice.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/evaluate_phase4a_security.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/evaluate_phase4a_simulator.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/evaluation_agent.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/read_screenshot.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/replay_cr001_practice.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/run_controlled_practice.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/run_fictional_pilot.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/run_live_public_smoke.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/run_representative_fictional.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/score_controlled_practice.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/score_representative_fictional.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/serve_evidence_frontend.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/suggest_review_changes.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/synthetic_chat_load.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/verify_official_setup.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "scripts/verify_public_language.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "system_start.bat",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "system_start.command",
+      "classification": "withhold_lecturer_material_pending_permission"
+    },
+    {
+      "path": "tests/test_agent.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_audit_checkpoint.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_conversation.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_execution.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_fictional_pilot.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_governance.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_handover.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_live_triage.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_mandarin.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_model.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_openai_preflight.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_policy.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_remediation.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_risk.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_state.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_submission.py",
+      "classification": "student_release_candidate_after_approval"
+    },
+    {
+      "path": "tests/test_verification.py",
+      "classification": "student_release_candidate_after_approval"
+    }
+  ]
+}

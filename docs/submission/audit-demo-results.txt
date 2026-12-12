@@ -1,0 +1,7 @@
+intact: standalone=OK; sealed=OK
+edit: standalone=BROKEN at record 2; sealed=BROKEN at record 2
+interior deletion: standalone=BROKEN at record 2; sealed=BROKEN at record 2
+reorder: standalone=BROKEN at record 1; sealed=BROKEN at record 1
+tail removal: standalone=OK; sealed=Export count or head differs from the authenticated checkpoint
+edited and rehashed: standalone=OK; sealed=Export count or head differs from the authenticated checkpoint
+reseal truncated: Export is shorter than the previous trusted seal

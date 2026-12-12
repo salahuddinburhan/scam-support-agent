@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.capstone_api/
+.capstone_api_receipts/
+*.key
+.venv/
+node_modules/
+*.db
+*.db.turn-*.lock
+*.db.stop
+audit_keys/
+audit*.jsonl
+results_*.json
+results/
+selamatpay-sim-image.tar

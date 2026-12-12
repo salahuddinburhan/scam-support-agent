@@ -1,0 +1,28 @@
+{
+  "practice1": {
+    "cases": 60,
+    "public_intent_label_present": 0,
+    "complete_masked_reads": 18,
+    "confirmed_handovers": 60,
+    "live_confidence_observations": 20,
+    "confidence_in_threshold_delta": 0,
+    "observed_stage": "shadow",
+    "eligible_baseline": null,
+    "eligible_candidate": null,
+    "effect_outcomes": null,
+    "limitation": "No attributable linked exposure in the retained Shadow cohort."
+  },
+  "practice2": {
+    "cases": 60,
+    "public_intent_label_present": 0,
+    "complete_masked_reads": 11,
+    "confirmed_handovers": 60,
+    "live_confidence_observations": 15,
+    "confidence_in_threshold_delta": 1,
+    "observed_stage": "shadow",
+    "eligible_baseline": null,
+    "eligible_candidate": null,
+    "effect_outcomes": null,
+    "limitation": "No attributable linked exposure in the retained Shadow cohort."
+  }
+}

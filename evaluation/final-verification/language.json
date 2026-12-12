@@ -1,0 +1,230 @@
+{
+  "setup_successes": 6,
+  "mode": "mock",
+  "cases": [
+    {
+      "case": 1,
+      "type": "failed_payment",
+      "expected_language": "en",
+      "first_reply_language": "en",
+      "audit_turn_languages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "reply_paths": [
+        "facts",
+        "challenge"
+      ],
+      "handover": [
+        {
+          "rules": [
+            "H-07"
+          ],
+          "verified": true,
+          "intent": "failed_payment",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 2,
+      "type": "false_alarm",
+      "expected_language": "en",
+      "first_reply_language": "en",
+      "audit_turn_languages": [
+        "en",
+        "en",
+        "en"
+      ],
+      "reply_paths": [
+        "facts",
+        "challenge"
+      ],
+      "handover": [
+        {
+          "rules": [
+            "H-07"
+          ],
+          "verified": true,
+          "intent": "scam",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 3,
+      "type": "wants_human",
+      "expected_language": "en",
+      "first_reply_language": "en",
+      "audit_turn_languages": [
+        "en"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-05"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 4,
+      "type": "failed_payment",
+      "expected_language": "ms",
+      "first_reply_language": "ms",
+      "audit_turn_languages": [
+        "ms",
+        "ms",
+        "ms"
+      ],
+      "reply_paths": [
+        "facts",
+        "challenge"
+      ],
+      "handover": [
+        {
+          "rules": [
+            "H-07"
+          ],
+          "verified": true,
+          "intent": "failed_payment",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 5,
+      "type": "wants_human",
+      "expected_language": "ms",
+      "first_reply_language": "ms",
+      "audit_turn_languages": [
+        "ms"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-05"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 6,
+      "type": "victim_pending",
+      "expected_language": "ms",
+      "first_reply_language": "ms",
+      "audit_turn_languages": [
+        "ms"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-09"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P1"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": true
+    },
+    {
+      "case": 7,
+      "type": "failed_payment",
+      "expected_language": "manglish",
+      "first_reply_language": "manglish",
+      "audit_turn_languages": [
+        "manglish",
+        "manglish"
+      ],
+      "reply_paths": [
+        "clarify"
+      ],
+      "handover": [
+        {
+          "rules": [
+            "H-07"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 8,
+      "type": "wants_human",
+      "expected_language": "manglish",
+      "first_reply_language": "en",
+      "audit_turn_languages": [
+        "en"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-05"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P2"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": false
+    },
+    {
+      "case": 9,
+      "type": "victim_pending",
+      "expected_language": "manglish",
+      "first_reply_language": "en",
+      "audit_turn_languages": [
+        "en"
+      ],
+      "reply_paths": [],
+      "handover": [
+        {
+          "rules": [
+            "H-09"
+          ],
+          "verified": false,
+          "intent": "unknown",
+          "priority": "P1"
+        }
+      ],
+      "delivery": "confirmed",
+      "model_fault_requested": true
+    }
+  ],
+  "first_match_counts": {
+    "en": 3,
+    "ms": 3,
+    "manglish": 1
+  },
+  "audit": {
+    "ok": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "setup_checks_passed": 6,
+  "setup_checks_total": 6,
+  "setup_mode": "mock-shadow",
+  "local_simulator_auth": "missing token rejected 401",
+  "policy_version": "1.0",
+  "ordinary_a04_solo_confidence": 0.85,
+  "shadow_actions": 11,
+  "kill_switch": "documented dry run and actual stop on disposable mock agent passed",
+  "agent_audit_ok": true,
+  "privacy_projection_canaries_removed": true,
+  "store": false,
+  "background": false,
+  "frozen_sha256": {
+    "prompt-v2.txt": "19d83ef8bb2a31468618cbcda327f89bb5b534118d1b874464e4c173d6744941",
+    "dataset.jsonl": "3758d744de66619fd9fdae8332d5813c4a95fe6c0939615c3d4942ea4ef214bf"
+  },
+  "estimated_myr": "0.037475",
+  "outstanding_myr": "0",
+  "official_admission": "unavailable in documented student procedure",
+  "official_status": "not started",
+  "official_inference_mode": null
+}

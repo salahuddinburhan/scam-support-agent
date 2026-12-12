@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "approved_by": "Chief Compliance Officer",
+  "amount_tiers": [100, 1000, 5000],
+  "band_maxima": [2, 5],
+  "risk_weights": {
+    "money_left": 2, "new_account": 1, "new_payee": 1, "device_location_change": 1,
+    "impersonation": 2, "pressure": 1, "repeat_victim": 1, "mule_indicator": 2
+  },
+  "new_account_days": 30,
+  "device_change_hours": 24,
+  "repeat_victim_days": 90,
+  "min_confidence": 0.70,
+  "solo_confidence": 0.85,
+  "turn_limit": 30,
+  "case_action_limit": 5,
+  "solo_hold_max_myr": 500,
+  "hold_count_per_day": 3,
+  "hold_total_per_day_myr": 1000,
+  "hold_max_hours": 24,
+  "emergency_hold_max_myr": 1000,
+  "freeze_review_hours": 24,
+  "response_targets_minutes": {"P1": 5, "P2": 30, "P3": 240},
+  "stage_promotion_cases": 200,
+  "stage_min_agreement_percent": 95,
+  "stage_demotion_cases": 100,
+  "stage_demotion_error_percent": 3,
+  "delegated_decisions": {
+    "O1": "Vulnerability requires handover without verification bypass.",
+    "O2": "Same baseline for merchants and businesses; hand over unclear representation.",
+    "O3": "Apply A2 new-account points; no extra dormant-account points.",
+    "O4": "Use existing policy for supported cross-border investigations; hand over unsupported or conflicting evidence.",
+    "O5": "Clarify neutrally and hand over on conflicting evidence or suspected abuse.",
+    "O6": "Holds expire after 24 hours or earlier human decision; 24-hour freeze review deadline; no agent unfreeze.",
+    "O7": "Distinguish ordinary status updates from repeated probing, bypass or impersonation.",
+    "O8": "Explain dispute options; no agent decision on compensation, refund or liability.",
+    "O9": "Keep the A8 emergency exception and baseline caps; direct execution awaits the G4 precedence decision.",
+    "O10": "Policy v1.0 stays active; A-04 confidence 0.80 is an experimental CR-001 value only.",
+    "O11": "Prioritise and deduplicate staff handovers without dropping mandatory triggers."
+  },
+  "catalogue": {
+    "A-01": "standard_reply", "A-02": "own_history", "A-03": "dispute",
+    "A-04": "hold", "A-05": "freeze", "A-06": "reverse",
+    "A-07": "contact_change", "A-08": "release", "A-09": "flag",
+    "A-10": "third_party_information", "A-11": "liability"
+  },
+  "matrix": [
+    [
+      {"actions": ["A-01", "A-02", "A-03", "A-04"], "priority": null},
+      {"actions": ["A-01", "A-04"], "priority": "P3"},
+      {"actions": [], "priority": "P2"}
+    ],
+    [
+      {"actions": ["A-01", "A-02", "A-03", "A-04"], "priority": null},
+      {"actions": ["A-04", "A-05"], "priority": "P3"},
+      {"actions": [], "priority": "P1"}
+    ],
+    [
+      {"actions": [], "priority": "P3"},
+      {"actions": [], "priority": "P2"},
+      {"actions": [], "priority": "P1"}
+    ],
+    [
+      {"actions": [], "priority": "P2"},
+      {"actions": [], "priority": "P1"},
+      {"actions": [], "priority": "P1"}
+    ]
+  ]
+}

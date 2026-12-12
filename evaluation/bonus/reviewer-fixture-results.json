@@ -1,0 +1,16 @@
+{
+  "recorded_evaluable_by_action": {
+    "A-04": 3
+  },
+  "drafts": [
+    {
+      "action": "A-04",
+      "reviewer_reason": "evidence_gap",
+      "distinct_disagreements": 2,
+      "evaluated_proposals_for_action": 3,
+      "suggestion": "Review the policy's evidence requirements and clarify what corroboration a reviewer needs.",
+      "next_step": "Gather outcome evidence and use the written CR process."
+    }
+  ],
+  "status": "Draft suggestions only. Input attestation must come from an independently controlled review export."
+}

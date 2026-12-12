@@ -1,0 +1,19 @@
+{
+  "opening_estimated_myr": "0.027732",
+  "closing_estimated_myr": "0.028468",
+  "additional_settled_myr": "0.000736",
+  "scope_settlements_millionths_myr": [
+    245,
+    241,
+    250
+  ],
+  "settled_model_requests": 3,
+  "matched_public_case_attempts_with_reported_usage": 2,
+  "matched_case_input_tokens": 642,
+  "matched_case_output_tokens": 59,
+  "matched_case_cached_input_tokens": 0,
+  "matched_case_reasoning_tokens": 0,
+  "unattributed_to_public_case_settlement_myr": "0.000245",
+  "unattributed_provider_token_detail": "not retained",
+  "unsettled_reservations": 0
+}

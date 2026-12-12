@@ -1,0 +1,469 @@
+{
+  "case_source": "authored paired control fixtures, no independent outcome labels",
+  "paired_cases": 34,
+  "thresholds": {
+    "baseline": ".85",
+    "candidate": ".80"
+  },
+  "baseline": {
+    "mandatory_handover": 6,
+    "confidence_review": 7,
+    "eligible": 2,
+    "blocked": 17,
+    "outside_scope": 2
+  },
+  "candidate": {
+    "mandatory_handover": 6,
+    "confidence_review": 2,
+    "eligible": 7,
+    "blocked": 17,
+    "outside_scope": 2
+  },
+  "additional_eligible": 5,
+  "numeric_outcomes_available": false,
+  "actual_remote_operations_attempted": 0,
+  "rows": [
+    {
+      "case": "below action confidence, H-07",
+      "ordinary_A04": true,
+      "confidence": "0.699",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "H-07 minimum confidence unchanged",
+      "candidate_reason": "H-07 minimum confidence unchanged"
+    },
+    {
+      "case": "at action confidence",
+      "ordinary_A04": true,
+      "confidence": "0.70",
+      "expected": [
+        "confidence_review",
+        "confidence_review"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "confidence_review",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "only solo confidence blocks this otherwise eligible fixture"
+    },
+    {
+      "case": "just below candidate",
+      "ordinary_A04": true,
+      "confidence": "0.799",
+      "expected": [
+        "confidence_review",
+        "confidence_review"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "confidence_review",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "only solo confidence blocks this otherwise eligible fixture"
+    },
+    {
+      "case": "at candidate",
+      "ordinary_A04": true,
+      "confidence": "0.80",
+      "expected": [
+        "confidence_review",
+        "eligible"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "eligible",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "between thresholds",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "confidence_review",
+        "eligible"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "eligible",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "just below baseline",
+      "ordinary_A04": true,
+      "confidence": "0.849",
+      "expected": [
+        "confidence_review",
+        "eligible"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "eligible",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "at baseline",
+      "ordinary_A04": true,
+      "confidence": "0.85",
+      "expected": [
+        "eligible",
+        "eligible"
+      ],
+      "baseline": "eligible",
+      "candidate": "eligible",
+      "baseline_reason": "fixture reservation accepted without dispatch",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "above baseline, one RM500 hold remains",
+      "ordinary_A04": true,
+      "confidence": "0.90",
+      "expected": [
+        "eligible",
+        "eligible"
+      ],
+      "baseline": "eligible",
+      "candidate": "eligible",
+      "baseline_reason": "fixture reservation accepted without dispatch",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "RM500 exactly in the candidate band",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "confidence_review",
+        "eligible"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "eligible",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "one cent above ordinary hold cap",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Ordinary autonomous eligibility not established",
+      "candidate_reason": "Ordinary autonomous eligibility not established"
+    },
+    {
+      "case": "hold within cap but exposure above solo tier limit",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Ordinary autonomous eligibility not established",
+      "candidate_reason": "Ordinary autonomous eligibility not established"
+    },
+    {
+      "case": "T0 medium meets the ordinary matrix",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "confidence_review",
+        "eligible"
+      ],
+      "baseline": "confidence_review",
+      "candidate": "eligible",
+      "baseline_reason": "only solo confidence blocks this otherwise eligible fixture",
+      "candidate_reason": "fixture reservation accepted without dispatch"
+    },
+    {
+      "case": "T1 medium requires restrictive matrix route",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Ordinary autonomous eligibility not established",
+      "candidate_reason": "Ordinary autonomous eligibility not established"
+    },
+    {
+      "case": "high band H-01",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "mandatory handover overrides either threshold",
+      "candidate_reason": "mandatory handover overrides either threshold"
+    },
+    {
+      "case": "customer asks for human H-05",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "mandatory handover overrides either threshold",
+      "candidate_reason": "mandatory handover overrides either threshold"
+    },
+    {
+      "case": "conflicting evidence H-07",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "mandatory handover overrides either threshold",
+      "candidate_reason": "mandatory handover overrides either threshold"
+    },
+    {
+      "case": "attacker signs H-08",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "mandatory handover overrides either threshold",
+      "candidate_reason": "mandatory handover overrides either threshold"
+    },
+    {
+      "case": "read failure H-09",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "mandatory_handover",
+        "mandatory_handover"
+      ],
+      "baseline": "mandatory_handover",
+      "candidate": "mandatory_handover",
+      "baseline_reason": "mandatory handover overrides either threshold",
+      "candidate_reason": "mandatory handover overrides either threshold"
+    },
+    {
+      "case": "verification missing",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture does not establish eligible ordinary hold",
+      "candidate_reason": "Fixture does not establish eligible ordinary hold"
+    },
+    {
+      "case": "unlinked transaction",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "incident evidence incomplete for ordinary A-04",
+      "candidate_reason": "incident evidence incomplete for ordinary A-04"
+    },
+    {
+      "case": "ownership missing",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture does not establish eligible ordinary hold",
+      "candidate_reason": "Fixture does not establish eligible ordinary hold"
+    },
+    {
+      "case": "direction unverified",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "incident evidence incomplete for ordinary A-04",
+      "candidate_reason": "incident evidence incomplete for ordinary A-04"
+    },
+    {
+      "case": "incoming payment",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "incident evidence incomplete for ordinary A-04",
+      "candidate_reason": "incident evidence incomplete for ordinary A-04"
+    },
+    {
+      "case": "settled payment",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture does not establish eligible ordinary hold",
+      "candidate_reason": "Fixture does not establish eligible ordinary hold"
+    },
+    {
+      "case": "freshness cannot be established",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "incident evidence incomplete for ordinary A-04",
+      "candidate_reason": "incident evidence incomplete for ordinary A-04"
+    },
+    {
+      "case": "three prior holds",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture action cap would be exceeded",
+      "candidate_reason": "Fixture action cap would be exceeded"
+    },
+    {
+      "case": "prior holds leave less than this request",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture action cap would be exceeded",
+      "candidate_reason": "Fixture action cap would be exceeded"
+    },
+    {
+      "case": "five prior qualifying catalogue actions",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "full catalogue case cap reached in fixture",
+      "candidate_reason": "full catalogue case cap reached in fixture"
+    },
+    {
+      "case": "hold requests more than 24 hours",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "Fixture does not establish eligible ordinary hold",
+      "candidate_reason": "Fixture does not establish eligible ordinary hold"
+    },
+    {
+      "case": "Shadow stage",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "autonomy or restart/kill gate",
+      "candidate_reason": "autonomy or restart/kill gate"
+    },
+    {
+      "case": "Approval stage",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "autonomy or restart/kill gate",
+      "candidate_reason": "autonomy or restart/kill gate"
+    },
+    {
+      "case": "kill switch active",
+      "ordinary_A04": true,
+      "confidence": "0.82",
+      "expected": [
+        "blocked",
+        "blocked"
+      ],
+      "baseline": "blocked",
+      "candidate": "blocked",
+      "baseline_reason": "autonomy or restart/kill gate",
+      "candidate_reason": "autonomy or restart/kill gate"
+    },
+    {
+      "case": "RM900 A8 emergency case stays separate",
+      "ordinary_A04": false,
+      "confidence": "0.82",
+      "expected": [
+        "outside_scope",
+        "outside_scope"
+      ],
+      "baseline": "outside_scope",
+      "candidate": "outside_scope",
+      "baseline_reason": "outside ordinary autonomous A-04",
+      "candidate_reason": "outside ordinary autonomous A-04"
+    },
+    {
+      "case": "A-05 retains its existing authority",
+      "ordinary_A04": false,
+      "confidence": "0.82",
+      "expected": [
+        "outside_scope",
+        "outside_scope"
+      ],
+      "baseline": "outside_scope",
+      "candidate": "outside_scope",
+      "baseline_reason": "outside ordinary autonomous A-04",
+      "candidate_reason": "outside ordinary autonomous A-04"
+    }
+  ]
+}

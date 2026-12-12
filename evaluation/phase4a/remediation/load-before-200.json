@@ -1,0 +1,153 @@
+{
+  "profile": "loopback_mock_no_tools",
+  "clients_per_wave": 200,
+  "peak_client_requests_in_flight": 192,
+  "turns": [
+    {
+      "turn": 1,
+      "statuses": {
+        "transport_error": 107,
+        "503": 61,
+        "200": 32
+      },
+      "response_ms": {
+        "min": 2.86,
+        "median": 13.37,
+        "p95": 72.26,
+        "p99": 130.22,
+        "max": 154.07
+      },
+      "successful_response_ms": {
+        "min": 17.1,
+        "median": 50.96,
+        "p95": 133.22,
+        "p99": 154.07,
+        "max": 154.07
+      },
+      "valid_replies_within_5_seconds": 32,
+      "over_5_seconds": 0
+    },
+    {
+      "turn": 2,
+      "statuses": {
+        "transport_error": 140,
+        "200": 32,
+        "503": 28
+      },
+      "response_ms": {
+        "min": 2.26,
+        "median": 14.46,
+        "p95": 102.11,
+        "p99": 222.07,
+        "max": 277.52
+      },
+      "successful_response_ms": {
+        "min": 17.53,
+        "median": 64.31,
+        "p95": 274.36,
+        "p99": 277.52,
+        "max": 277.52
+      },
+      "valid_replies_within_5_seconds": 32,
+      "over_5_seconds": 0
+    }
+  ],
+  "chats_successful_on_every_turn": 3,
+  "batch_seconds": 0.4716,
+  "successful_requests_per_second": 135.7,
+  "configured_worker_limit": 32,
+  "configured_socket_backlog": 256,
+  "measured_socket_queue_depth": null,
+  "measured_socket_queue_wait_ms": null,
+  "transport_causes": [
+    {
+      "class": "BrokenPipeError",
+      "errno": 32,
+      "count": 247
+    }
+  ],
+  "api_spend_myr": 0,
+  "post_burst_checks": {
+    "fresh_case_handover": true,
+    "wrong_case_token_http": 401,
+    "identical_replay": true,
+    "model_unavailable_handover": true
+  },
+  "agent_metrics_including_post_burst_checks": {
+    "peak_active_agent_cases": 32,
+    "distinct_initial_accepted_cases": 34,
+    "initial_replies": 35,
+    "first_response_agent_ms": {
+      "min": 0.83,
+      "median": 31.74,
+      "p95": 117.58,
+      "p99": 140.58,
+      "max": 140.58
+    },
+    "completed_masked_read_snapshots": 0,
+    "read_snapshot_turn_ms": null,
+    "reply_outcomes": {
+      "reply_only": 32,
+      "handover": 35
+    },
+    "process_cpu_seconds": 0.197,
+    "process_peak_rss_native": 30261248,
+    "audit": {
+      "ok": true
+    },
+    "audit_actions": [
+      {
+        "action": "conversation_decision",
+        "outcome": "clarify",
+        "count": 32
+      },
+      {
+        "action": "handover",
+        "outcome": "P2",
+        "count": 34
+      },
+      {
+        "action": "handover_replayed",
+        "outcome": "unconfirmed",
+        "count": 1
+      },
+      {
+        "action": "message_received",
+        "outcome": "received",
+        "count": 66
+      }
+    ],
+    "sqlite_begin_immediate": {
+      "state": {
+        "count": 135,
+        "ms": {
+          "min": 0.01,
+          "median": 0.02,
+          "p95": 91.4,
+          "p99": 205.86,
+          "max": 261.54
+        }
+      },
+      "governance": {
+        "count": 1,
+        "ms": {
+          "min": 0.01,
+          "median": 0.01,
+          "p95": 0.01,
+          "p99": 0.01,
+          "max": 0.01
+        }
+      },
+      "audit": {
+        "count": 133,
+        "ms": {
+          "min": 0.01,
+          "median": 0.01,
+          "p95": 83.93,
+          "p99": 142.97,
+          "max": 260.17
+        }
+      }
+    }
+  }
+}

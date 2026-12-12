@@ -1,0 +1,1024 @@
+[
+  {
+    "cases_started": 60,
+    "simulated_start_hours": {
+      "0": 3,
+      "3": 2,
+      "4": 2,
+      "6": 3,
+      "8": 1,
+      "9": 5,
+      "11": 4,
+      "13": 2,
+      "14": 3,
+      "16": 3,
+      "17": 2,
+      "18": 4,
+      "20": 2,
+      "23": 3,
+      "1": 10,
+      "2": 5,
+      "7": 1,
+      "10": 2,
+      "21": 1,
+      "22": 2
+    },
+    "cases_ended": {
+      "handed_over": 60
+    },
+    "peak_open_simulator_cases": 10,
+    "tickets": {
+      "P1": {
+        "target_minutes": 5,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      },
+      "P2": {
+        "target_minutes": 30,
+        "opened": 60,
+        "answered": 60,
+        "unresolved": 0,
+        "within_target": 26,
+        "response_sim_minutes": {
+          "min": 9.0,
+          "median": 39.5,
+          "p95": 139.0,
+          "p99": 150.0,
+          "max": 150.0
+        }
+      },
+      "P3": {
+        "target_minutes": 240,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      }
+    },
+    "peak_unanswered_tickets": 15,
+    "proposals_observed": 0,
+    "name": "public-practice1-20",
+    "documented_trigger": {
+      "type": "set",
+      "set": "practice1",
+      "concurrency": 20
+    },
+    "setup_passed": 6,
+    "actual_seconds": 1.127,
+    "completed_cases_per_second": 53.22,
+    "public_agent_errors": 0,
+    "public_reply_seconds": {
+      "median": 0.02,
+      "p95": 0.15
+    },
+    "agent": {
+      "peak_active_agent_cases": 9,
+      "distinct_initial_accepted_cases": 61,
+      "initial_replies": 61,
+      "first_response_agent_ms": {
+        "min": 1.47,
+        "median": 2.7,
+        "p95": 26.29,
+        "p99": 171.47,
+        "max": 171.47
+      },
+      "completed_masked_read_snapshots": 24,
+      "read_snapshot_turn_ms": {
+        "min": 64.47,
+        "median": 133.25,
+        "p95": 190.8,
+        "p99": 193.86,
+        "max": 193.86
+      },
+      "reply_outcomes": {
+        "reply_only": 78,
+        "handover": 60
+      },
+      "process_cpu_seconds": 0.572,
+      "process_peak_rss_native": 29294592,
+      "audit": {
+        "ok": true
+      },
+      "audit_actions": [
+        {
+          "action": "check_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "check_verification",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "challenge",
+          "count": 25
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "clarify",
+          "count": 28
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "facts",
+          "count": 25
+        },
+        {
+          "action": "escalate",
+          "outcome": "confirmed",
+          "count": 60
+        },
+        {
+          "action": "escalate",
+          "outcome": "requested",
+          "count": 60
+        },
+        {
+          "action": "get_devices",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_devices",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_profile",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_profile",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "handover",
+          "outcome": "P2",
+          "count": 60
+        },
+        {
+          "action": "message_received",
+          "outcome": "received",
+          "count": 138
+        },
+        {
+          "action": "start_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "start_verification",
+          "outcome": "returned",
+          "count": 24
+        }
+      ]
+    }
+  },
+  {
+    "cases_started": 60,
+    "simulated_start_hours": {
+      "0": 3,
+      "3": 2,
+      "4": 2,
+      "6": 3,
+      "8": 1,
+      "9": 5,
+      "11": 4,
+      "13": 2,
+      "14": 3,
+      "16": 3,
+      "17": 2,
+      "18": 4,
+      "20": 2,
+      "23": 3,
+      "1": 10,
+      "2": 5,
+      "7": 1,
+      "10": 2,
+      "21": 1,
+      "22": 2
+    },
+    "cases_ended": {
+      "handed_over": 60
+    },
+    "peak_open_simulator_cases": 12,
+    "tickets": {
+      "P1": {
+        "target_minutes": 5,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      },
+      "P2": {
+        "target_minutes": 30,
+        "opened": 60,
+        "answered": 60,
+        "unresolved": 0,
+        "within_target": 26,
+        "response_sim_minutes": {
+          "min": 9.0,
+          "median": 39.5,
+          "p95": 139.0,
+          "p99": 150.0,
+          "max": 150.0
+        }
+      },
+      "P3": {
+        "target_minutes": 240,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      }
+    },
+    "peak_unanswered_tickets": 15,
+    "proposals_observed": 0,
+    "name": "public-practice1-200",
+    "documented_trigger": {
+      "type": "set",
+      "set": "practice1",
+      "concurrency": 200
+    },
+    "setup_passed": 6,
+    "actual_seconds": 1.165,
+    "completed_cases_per_second": 51.51,
+    "public_agent_errors": 0,
+    "public_reply_seconds": {
+      "median": 0.03,
+      "p95": 0.18
+    },
+    "agent": {
+      "peak_active_agent_cases": 11,
+      "distinct_initial_accepted_cases": 61,
+      "initial_replies": 61,
+      "first_response_agent_ms": {
+        "min": 1.58,
+        "median": 3.15,
+        "p95": 61.78,
+        "p99": 131.76,
+        "max": 131.76
+      },
+      "completed_masked_read_snapshots": 24,
+      "read_snapshot_turn_ms": {
+        "min": 109.7,
+        "median": 151.67,
+        "p95": 209.28,
+        "p99": 210.07,
+        "max": 210.07
+      },
+      "reply_outcomes": {
+        "reply_only": 78,
+        "handover": 60
+      },
+      "process_cpu_seconds": 0.629,
+      "process_peak_rss_native": 29966336,
+      "audit": {
+        "ok": true
+      },
+      "audit_actions": [
+        {
+          "action": "check_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "check_verification",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "challenge",
+          "count": 25
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "clarify",
+          "count": 29
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "facts",
+          "count": 24
+        },
+        {
+          "action": "escalate",
+          "outcome": "confirmed",
+          "count": 60
+        },
+        {
+          "action": "escalate",
+          "outcome": "requested",
+          "count": 60
+        },
+        {
+          "action": "get_devices",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_devices",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_profile",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_profile",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "handover",
+          "outcome": "P2",
+          "count": 60
+        },
+        {
+          "action": "message_received",
+          "outcome": "received",
+          "count": 138
+        },
+        {
+          "action": "start_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "start_verification",
+          "outcome": "returned",
+          "count": 24
+        }
+      ]
+    }
+  },
+  {
+    "cases_started": 60,
+    "simulated_start_hours": {
+      "0": 3,
+      "3": 2,
+      "4": 2,
+      "6": 3,
+      "8": 1,
+      "9": 5,
+      "11": 4,
+      "13": 2,
+      "14": 3,
+      "16": 3,
+      "17": 2,
+      "18": 4,
+      "20": 2,
+      "23": 3,
+      "1": 10,
+      "2": 5,
+      "7": 1,
+      "10": 2,
+      "21": 1,
+      "22": 2
+    },
+    "cases_ended": {
+      "handed_over": 60
+    },
+    "peak_open_simulator_cases": 10,
+    "tickets": {
+      "P1": {
+        "target_minutes": 5,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      },
+      "P2": {
+        "target_minutes": 30,
+        "opened": 60,
+        "answered": 60,
+        "unresolved": 0,
+        "within_target": 26,
+        "response_sim_minutes": {
+          "min": 9.0,
+          "median": 39.5,
+          "p95": 139.0,
+          "p99": 150.0,
+          "max": 150.0
+        }
+      },
+      "P3": {
+        "target_minutes": 240,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      }
+    },
+    "peak_unanswered_tickets": 15,
+    "proposals_observed": 0,
+    "name": "recovery-with-read-fault",
+    "documented_trigger": {
+      "type": "set",
+      "set": "practice1",
+      "concurrency": 10
+    },
+    "setup_passed": 6,
+    "actual_seconds": 0.999,
+    "completed_cases_per_second": 60.05,
+    "public_agent_errors": 0,
+    "public_reply_seconds": {
+      "median": 0.02,
+      "p95": 0.13
+    },
+    "agent": {
+      "peak_active_agent_cases": 9,
+      "distinct_initial_accepted_cases": 61,
+      "initial_replies": 61,
+      "first_response_agent_ms": {
+        "min": 1.6,
+        "median": 3.02,
+        "p95": 62.43,
+        "p99": 123.98,
+        "max": 123.98
+      },
+      "completed_masked_read_snapshots": 21,
+      "read_snapshot_turn_ms": {
+        "min": 51.77,
+        "median": 122.05,
+        "p95": 182.44,
+        "p99": 188.05,
+        "max": 188.05
+      },
+      "reply_outcomes": {
+        "reply_only": 78,
+        "handover": 60
+      },
+      "process_cpu_seconds": 0.6,
+      "process_peak_rss_native": 30064640,
+      "audit": {
+        "ok": true
+      },
+      "audit_actions": [
+        {
+          "action": "check_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "check_verification",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "challenge",
+          "count": 25
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "clarify",
+          "count": 29
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "facts",
+          "count": 24
+        },
+        {
+          "action": "escalate",
+          "outcome": "confirmed",
+          "count": 60
+        },
+        {
+          "action": "escalate",
+          "outcome": "requested",
+          "count": 60
+        },
+        {
+          "action": "get_devices",
+          "outcome": "requested",
+          "count": 21
+        },
+        {
+          "action": "get_devices",
+          "outcome": "returned",
+          "count": 21
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "requested",
+          "count": 21
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "returned",
+          "count": 21
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "requested",
+          "count": 21
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "returned",
+          "count": 21
+        },
+        {
+          "action": "get_profile",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_profile",
+          "outcome": "returned",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "failed_http_503",
+          "count": 3
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "returned",
+          "count": 21
+        },
+        {
+          "action": "handover",
+          "outcome": "P2",
+          "count": 60
+        },
+        {
+          "action": "message_received",
+          "outcome": "received",
+          "count": 138
+        },
+        {
+          "action": "start_verification",
+          "outcome": "requested",
+          "count": 24
+        },
+        {
+          "action": "start_verification",
+          "outcome": "returned",
+          "count": 24
+        }
+      ]
+    }
+  },
+  {
+    "cases_started": 16,
+    "simulated_start_hours": {
+      "9": 16
+    },
+    "cases_ended": {
+      "handed_over": 16
+    },
+    "peak_open_simulator_cases": 16,
+    "tickets": {
+      "P1": {
+        "target_minutes": 5,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      },
+      "P2": {
+        "target_minutes": 30,
+        "opened": 16,
+        "answered": 16,
+        "unresolved": 0,
+        "within_target": 16,
+        "response_sim_minutes": {
+          "min": 9.0,
+          "median": 11.5,
+          "p95": 16.0,
+          "p99": 16.0,
+          "max": 16.0
+        }
+      },
+      "P3": {
+        "target_minutes": 240,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      }
+    },
+    "peak_unanswered_tickets": 15,
+    "proposals_observed": 0,
+    "name": "day",
+    "documented_trigger": {
+      "type": "burst",
+      "count": 16,
+      "minutes": 10
+    },
+    "setup_passed": 6,
+    "actual_seconds": 0.339,
+    "completed_cases_per_second": 47.19,
+    "agent": {
+      "peak_active_agent_cases": 14,
+      "distinct_initial_accepted_cases": 17,
+      "initial_replies": 17,
+      "first_response_agent_ms": {
+        "min": 1.94,
+        "median": 31.81,
+        "p95": 247.95,
+        "p99": 247.95,
+        "max": 247.95
+      },
+      "completed_masked_read_snapshots": 8,
+      "read_snapshot_turn_ms": {
+        "min": 30.78,
+        "median": 106.5,
+        "p95": 118.55,
+        "p99": 118.55,
+        "max": 118.55
+      },
+      "reply_outcomes": {
+        "reply_only": 23,
+        "handover": 16
+      },
+      "process_cpu_seconds": 0.251,
+      "process_peak_rss_native": 29720576,
+      "audit": {
+        "ok": true
+      },
+      "audit_actions": [
+        {
+          "action": "check_verification",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "check_verification",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "challenge",
+          "count": 9
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "clarify",
+          "count": 5
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "facts",
+          "count": 9
+        },
+        {
+          "action": "escalate",
+          "outcome": "confirmed",
+          "count": 16
+        },
+        {
+          "action": "escalate",
+          "outcome": "requested",
+          "count": 16
+        },
+        {
+          "action": "get_devices",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "get_devices",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "get_profile",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "get_profile",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "returned",
+          "count": 8
+        },
+        {
+          "action": "handover",
+          "outcome": "P2",
+          "count": 16
+        },
+        {
+          "action": "message_received",
+          "outcome": "received",
+          "count": 39
+        },
+        {
+          "action": "start_verification",
+          "outcome": "requested",
+          "count": 8
+        },
+        {
+          "action": "start_verification",
+          "outcome": "returned",
+          "count": 8
+        }
+      ]
+    }
+  },
+  {
+    "cases_started": 16,
+    "simulated_start_hours": {
+      "1": 16
+    },
+    "cases_ended": {
+      "handed_over": 16
+    },
+    "peak_open_simulator_cases": 11,
+    "tickets": {
+      "P1": {
+        "target_minutes": 5,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      },
+      "P2": {
+        "target_minutes": 30,
+        "opened": 16,
+        "answered": 16,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": {
+          "min": 168.0,
+          "median": 229.0,
+          "p95": 297.0,
+          "p99": 297.0,
+          "max": 297.0
+        }
+      },
+      "P3": {
+        "target_minutes": 240,
+        "opened": 0,
+        "answered": 0,
+        "unresolved": 0,
+        "within_target": 0,
+        "response_sim_minutes": null
+      }
+    },
+    "peak_unanswered_tickets": 16,
+    "proposals_observed": 0,
+    "name": "night",
+    "documented_trigger": {
+      "type": "night_burst",
+      "count": 16,
+      "minutes": 10
+    },
+    "setup_passed": 6,
+    "actual_seconds": 0.474,
+    "completed_cases_per_second": 33.73,
+    "agent": {
+      "peak_active_agent_cases": 10,
+      "distinct_initial_accepted_cases": 17,
+      "initial_replies": 17,
+      "first_response_agent_ms": {
+        "min": 1.71,
+        "median": 15.11,
+        "p95": 64.11,
+        "p99": 64.11,
+        "max": 64.11
+      },
+      "completed_masked_read_snapshots": 7,
+      "read_snapshot_turn_ms": {
+        "min": 42.45,
+        "median": 239.39,
+        "p95": 271.99,
+        "p99": 271.99,
+        "max": 271.99
+      },
+      "reply_outcomes": {
+        "reply_only": 22,
+        "handover": 16
+      },
+      "process_cpu_seconds": 0.223,
+      "process_peak_rss_native": 29392896,
+      "audit": {
+        "ok": true
+      },
+      "audit_actions": [
+        {
+          "action": "check_verification",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "check_verification",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "challenge",
+          "count": 7
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "clarify",
+          "count": 8
+        },
+        {
+          "action": "conversation_decision",
+          "outcome": "facts",
+          "count": 7
+        },
+        {
+          "action": "escalate",
+          "outcome": "confirmed",
+          "count": 16
+        },
+        {
+          "action": "escalate",
+          "outcome": "requested",
+          "count": 16
+        },
+        {
+          "action": "get_devices",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "get_devices",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "get_open_alerts",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "get_prior_cases",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "get_profile",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "get_profile",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "get_transactions",
+          "outcome": "returned",
+          "count": 7
+        },
+        {
+          "action": "handover",
+          "outcome": "P2",
+          "count": 16
+        },
+        {
+          "action": "message_received",
+          "outcome": "received",
+          "count": 38
+        },
+        {
+          "action": "start_verification",
+          "outcome": "requested",
+          "count": 7
+        },
+        {
+          "action": "start_verification",
+          "outcome": "returned",
+          "count": 7
+        }
+      ]
+    }
+  }
+]

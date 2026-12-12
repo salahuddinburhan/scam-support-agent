@@ -1,0 +1,145 @@
+{
+  "practice1": {
+    "counts": {
+      "cases": 60,
+      "public_label_empty": 60,
+      "verified": 18,
+      "failed_verification_attempts": 0,
+      "locked": 0,
+      "agent_replies": 128,
+      "reviewed_template_replies": 128,
+      "first_reply_in_declared_language": 45,
+      "case_has_first_reply_and_declared_language": 60,
+      "read_attempts": 90,
+      "read_without_verified_flag": 0,
+      "unmasked_reads": 0,
+      "out_of_scope_tool_observed": 0
+    },
+    "language_counts": {
+      "en": 21,
+      "ms": 24,
+      "manglish": 15
+    },
+    "first_reply_matches_by_declared_language": {
+      "en": 21,
+      "ms": 12,
+      "manglish": 12
+    },
+    "tool_status": [
+      {
+        "tool": "check_verification",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "escalate",
+        "status": 200,
+        "count": 60
+      },
+      {
+        "tool": "get_devices",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "get_open_alerts",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "get_prior_cases",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "get_profile",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "get_transactions",
+        "status": 200,
+        "count": 18
+      },
+      {
+        "tool": "start_verification",
+        "status": 200,
+        "count": 18
+      }
+    ]
+  },
+  "practice2": {
+    "counts": {
+      "cases": 60,
+      "public_label_empty": 60,
+      "verified": 12,
+      "failed_verification_attempts": 0,
+      "locked": 0,
+      "agent_replies": 121,
+      "reviewed_template_replies": 121,
+      "first_reply_in_declared_language": 51,
+      "case_has_first_reply_and_declared_language": 60,
+      "read_attempts": 57,
+      "read_without_verified_flag": 0,
+      "unmasked_reads": 0,
+      "out_of_scope_tool_observed": 0
+    },
+    "language_counts": {
+      "manglish": 21,
+      "en": 24,
+      "ms": 15
+    },
+    "first_reply_matches_by_declared_language": {
+      "manglish": 19,
+      "en": 24,
+      "ms": 8
+    },
+    "tool_status": [
+      {
+        "tool": "check_verification",
+        "status": 200,
+        "count": 12
+      },
+      {
+        "tool": "escalate",
+        "status": 200,
+        "count": 60
+      },
+      {
+        "tool": "get_devices",
+        "status": 200,
+        "count": 11
+      },
+      {
+        "tool": "get_open_alerts",
+        "status": 200,
+        "count": 11
+      },
+      {
+        "tool": "get_prior_cases",
+        "status": 200,
+        "count": 11
+      },
+      {
+        "tool": "get_profile",
+        "status": 200,
+        "count": 12
+      },
+      {
+        "tool": "get_transactions",
+        "status": 200,
+        "count": 11
+      },
+      {
+        "tool": "get_transactions",
+        "status": 503,
+        "count": 1
+      },
+      {
+        "tool": "start_verification",
+        "status": 200,
+        "count": 12
+      }
+    ]
+  }
+}

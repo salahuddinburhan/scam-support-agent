@@ -1,0 +1,114 @@
+{
+  "profile": "loopback_mock_no_tools",
+  "clients_per_wave": 200,
+  "peak_client_requests_in_flight": 193,
+  "turns": [
+    {
+      "turn": 1,
+      "statuses": {
+        "transport_error": 132,
+        "200": 35,
+        "503": 33
+      },
+      "response_ms": {
+        "min": 2.95,
+        "median": 16.26,
+        "p95": 65.62,
+        "p99": 92.21,
+        "max": 114.5
+      },
+      "successful_response_ms": {
+        "min": 19.51,
+        "median": 48.87,
+        "p95": 97.13,
+        "p99": 114.5,
+        "max": 114.5
+      },
+      "valid_replies_within_5_seconds": 35,
+      "over_5_seconds": 0
+    },
+    {
+      "turn": 2,
+      "statuses": {
+        "transport_error": 142,
+        "200": 33,
+        "503": 25
+      },
+      "response_ms": {
+        "min": 3.15,
+        "median": 13.63,
+        "p95": 89.55,
+        "p99": 177.71,
+        "max": 230.11
+      },
+      "successful_response_ms": {
+        "min": 16.4,
+        "median": 55.57,
+        "p95": 178.2,
+        "p99": 230.11,
+        "max": 230.11
+      },
+      "valid_replies_within_5_seconds": 33,
+      "over_5_seconds": 0
+    }
+  ],
+  "chats_successful_on_every_turn": 0,
+  "batch_seconds": 0.3968,
+  "successful_requests_per_second": 171.37,
+  "configured_worker_limit": 32,
+  "configured_socket_backlog": 256,
+  "measured_socket_queue_depth": null,
+  "measured_socket_queue_wait_ms": null,
+  "api_spend_myr": 0,
+  "post_burst_checks": {
+    "fresh_case_handover": true,
+    "wrong_case_token_http": 401,
+    "identical_replay": true,
+    "model_unavailable_handover": true
+  },
+  "agent_metrics_including_post_burst_checks": {
+    "peak_active_agent_cases": 32,
+    "distinct_initial_accepted_cases": 37,
+    "initial_replies": 38,
+    "first_response_agent_ms": {
+      "min": 0.75,
+      "median": 28.0,
+      "p95": 76.09,
+      "p99": 102.77,
+      "max": 102.77
+    },
+    "completed_masked_read_snapshots": 0,
+    "read_snapshot_turn_ms": null,
+    "reply_outcomes": {
+      "reply_only": 35,
+      "handover": 36
+    },
+    "process_cpu_seconds": 0.2,
+    "process_peak_rss_native": 31014912,
+    "audit": {
+      "ok": true
+    },
+    "audit_actions": [
+      {
+        "action": "conversation_decision",
+        "outcome": "clarify",
+        "count": 35
+      },
+      {
+        "action": "handover",
+        "outcome": "P2",
+        "count": 35
+      },
+      {
+        "action": "handover_replayed",
+        "outcome": "unconfirmed",
+        "count": 1
+      },
+      {
+        "action": "message_received",
+        "outcome": "received",
+        "count": 70
+      }
+    ]
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "read-fault": {
+    "run": "read-fault",
+    "case_records": 1,
+    "simulator": {
+      "event": "simulator",
+      "attempted": 1,
+      "reported_completed": 1,
+      "cases_started": 1,
+      "simulated_start_hours": {
+        "1": 1
+      },
+      "cases_ended": {
+        "handed_over": 1
+      },
+      "peak_open_simulator_cases": 1,
+      "tickets": {
+        "P1": {
+          "target_minutes": 5,
+          "opened": 0,
+          "answered": 0,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": null
+        },
+        "P2": {
+          "target_minutes": 30,
+          "opened": 1,
+          "answered": 1,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": {
+            "min": 55.0,
+            "median": 55.0,
+            "p95": 55.0,
+            "p99": 55.0,
+            "max": 55.0
+          }
+        },
+        "P3": {
+          "target_minutes": 240,
+          "opened": 0,
+          "answered": 0,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": null
+        }
+      },
+      "peak_unanswered_tickets": 1,
+      "proposals_observed": 0
+    },
+    "audit": {
+      "ok": true
+    },
+    "model_usage": {
+      "input_tokens": 319,
+      "output_tokens": 28,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "settlements": 1,
+      "off_plan_blocked": 0,
+      "usage_missing_cached_details": 0,
+      "usage_missing_reasoning_details": 0
+    },
+    "spend": {
+      "opening_myr": "0.028468",
+      "closing_myr": "0.028711",
+      "additional_ledger_estimate_myr": "0.000243"
+    },
+    "actions": {
+      "confirmed_handover": 1,
+      "verified_handover": 1,
+      "check_verification:requested": 1,
+      "check_verification:returned": 1,
+      "conversation_decision:challenge": 1,
+      "conversation_decision:facts": 1,
+      "escalate:confirmed": 1,
+      "escalate:requested": 1,
+      "get_profile:requested": 1,
+      "get_profile:returned": 1,
+      "get_transactions:failed_http_503": 1,
+      "get_transactions:requested": 1,
+      "handover:P2": 1,
+      "investigation:incomplete": 1,
+      "message_received:received": 3,
+      "model_advisories:filtered": 1,
+      "model_request:classified": 1,
+      "model_request:reserved": 1,
+      "privacy_projection:selected": 1,
+      "start_verification:requested": 1,
+      "start_verification:returned": 1
+    },
+    "handover_rules": {
+      "H-09": 1
+    },
+    "model_bypasses": {},
+    "language_grouping": "public language when provided, otherwise first local reply language",
+    "languages": {
+      "ms": {
+        "cases": 1,
+        "observed_first_reply": 1,
+        "first_reply_within_5s": 1,
+        "model": 1,
+        "complete_investigation": 0,
+        "verified_handover": 1,
+        "confirmed_handover": 1
+      }
+    },
+    "by_public_case_type": {},
+    "latency": {
+      "agent_first_reply_ms": {
+        "min": 4167.3,
+        "median": 4167.3,
+        "p95": 4167.3,
+        "p99": 4167.3,
+        "max": 4167.3
+      },
+      "first_within_five_seconds": 1,
+      "first_observed": 1,
+      "masked_reads_ms": null,
+      "masked_reads_completed": 0,
+      "investigation_http_turn_ms": null
+    }
+  },
+  "practice1": {
+    "run": "practice1",
+    "case_records": 60,
+    "simulator": {
+      "event": "simulator",
+      "run_id": "R082505-036301",
+      "attempted": 60,
+      "reported_completed": 60,
+      "status": "finished",
+      "wall_seconds": 33.142,
+      "agent_errors": 0,
+      "all_reply_seconds": {
+        "median": 0.01,
+        "p95": 0.97
+      },
+      "cases_started": 60,
+      "simulated_start_hours": {
+        "0": 3,
+        "3": 2,
+        "4": 2,
+        "6": 3,
+        "8": 1,
+        "9": 5,
+        "11": 4,
+        "13": 2,
+        "14": 3,
+        "16": 3,
+        "17": 2,
+        "18": 4,
+        "20": 2,
+        "23": 3,
+        "1": 10,
+        "2": 5,
+        "7": 1,
+        "10": 2,
+        "21": 1,
+        "22": 2
+      },
+      "cases_ended": {
+        "handed_over": 60
+      },
+      "peak_open_simulator_cases": 1,
+      "tickets": {
+        "P1": {
+          "target_minutes": 5,
+          "opened": 2,
+          "answered": 2,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": {
+            "min": 13.0,
+            "median": 19.5,
+            "p95": 26.0,
+            "p99": 26.0,
+            "max": 26.0
+          }
+        },
+        "P2": {
+          "target_minutes": 30,
+          "opened": 58,
+          "answered": 58,
+          "unresolved": 0,
+          "within_target": 26,
+          "response_sim_minutes": {
+            "min": 9.0,
+            "median": 38.5,
+            "p95": 132.0,
+            "p99": 139.0,
+            "max": 139.0
+          }
+        },
+        "P3": {
+          "target_minutes": 240,
+          "opened": 0,
+          "answered": 0,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": null
+        }
+      },
+      "peak_unanswered_tickets": 14,
+      "proposals_observed": 0
+    },
+    "audit": {
+      "ok": true
+    },
+    "model_usage": {
+      "input_tokens": 6350,
+      "output_tokens": 635,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "settlements": 20,
+      "off_plan_blocked": 0,
+      "usage_missing_cached_details": 0,
+      "usage_missing_reasoning_details": 0
+    },
+    "spend": {
+      "opening_myr": "0.028711",
+      "closing_myr": "0.033725",
+      "additional_ledger_estimate_myr": "0.005014"
+    },
+    "actions": {
+      "confirmed_handover": 60,
+      "conversation_decision:clarify": 31,
+      "escalate:confirmed": 60,
+      "escalate:requested": 60,
+      "handover:P2": 58,
+      "message_received:received": 128,
+      "model_request:no_shareable_issue": 62,
+      "privacy_projection:withheld": 62,
+      "verified_handover": 18,
+      "check_verification:requested": 18,
+      "check_verification:returned": 18,
+      "conversation_decision:challenge": 19,
+      "conversation_decision:facts": 18,
+      "get_devices:requested": 18,
+      "get_devices:returned": 18,
+      "get_open_alerts:requested": 18,
+      "get_open_alerts:returned": 18,
+      "get_prior_cases:requested": 18,
+      "get_prior_cases:returned": 18,
+      "get_profile:requested": 18,
+      "get_profile:returned": 18,
+      "get_transactions:requested": 18,
+      "get_transactions:returned": 18,
+      "investigation:complete": 18,
+      "model_advisories:filtered": 20,
+      "model_request:classified": 20,
+      "model_request:reserved": 20,
+      "privacy_projection:selected": 20,
+      "start_verification:requested": 18,
+      "start_verification:returned": 18,
+      "handover:P1": 2
+    },
+    "handover_rules": {
+      "H-07": 51,
+      "H-04": 4,
+      "H-08": 2,
+      "H-10": 2,
+      "H-05": 3
+    },
+    "model_bypasses": {
+      "no_shareable_issue": 31,
+      "local_policy_or_failure": 9
+    },
+    "language_grouping": "public language when provided, otherwise first local reply language",
+    "languages": {
+      "en": {
+        "cases": 21,
+        "observed_first_reply": 21,
+        "first_reply_within_5s": 21,
+        "model": 6,
+        "complete_investigation": 4,
+        "verified_handover": 4,
+        "confirmed_handover": 21
+      },
+      "ms": {
+        "cases": 24,
+        "observed_first_reply": 24,
+        "first_reply_within_5s": 24,
+        "model": 8,
+        "complete_investigation": 8,
+        "verified_handover": 8,
+        "confirmed_handover": 24
+      },
+      "manglish": {
+        "cases": 15,
+        "observed_first_reply": 15,
+        "first_reply_within_5s": 15,
+        "model": 6,
+        "complete_investigation": 6,
+        "verified_handover": 6,
+        "confirmed_handover": 15
+      }
+    },
+    "by_public_case_type": {},
+    "latency": {
+      "agent_first_reply_ms": {
+        "min": 2.3,
+        "median": 8.05,
+        "p95": 1069.51,
+        "p99": 3935.59,
+        "max": 3935.59
+      },
+      "first_within_five_seconds": 60,
+      "first_observed": 60,
+      "masked_reads_ms": {
+        "min": 17.71,
+        "median": 23.77,
+        "p95": 49.71,
+        "p99": 49.71,
+        "max": 49.71
+      },
+      "masked_reads_completed": 18,
+      "investigation_http_turn_ms": {
+        "min": 30.0,
+        "median": 42.17,
+        "p95": 128.29,
+        "p99": 128.29,
+        "max": 128.29
+      }
+    }
+  },
+  "practice2": {
+    "run": "practice2",
+    "case_records": 60,
+    "simulator": {
+      "event": "simulator",
+      "run_id": "R082539-bf2c93",
+      "attempted": 60,
+      "reported_completed": 60,
+      "status": "finished",
+      "wall_seconds": 17.337,
+      "agent_errors": 0,
+      "all_reply_seconds": {
+        "median": 0.01,
+        "p95": 1.06
+      },
+      "cases_started": 60,
+      "simulated_start_hours": {
+        "0": 2,
+        "1": 11,
+        "2": 7,
+        "4": 5,
+        "6": 1,
+        "7": 2,
+        "8": 3,
+        "9": 3,
+        "11": 4,
+        "12": 1,
+        "13": 4,
+        "14": 2,
+        "17": 2,
+        "18": 1,
+        "19": 4,
+        "21": 2,
+        "23": 2,
+        "15": 1,
+        "16": 2,
+        "22": 1
+      },
+      "cases_ended": {
+        "handed_over": 60
+      },
+      "peak_open_simulator_cases": 1,
+      "tickets": {
+        "P1": {
+          "target_minutes": 5,
+          "opened": 3,
+          "answered": 3,
+          "unresolved": 0,
+          "within_target": 2,
+          "response_sim_minutes": {
+            "min": 2.0,
+            "median": 2.0,
+            "p95": 8.0,
+            "p99": 8.0,
+            "max": 8.0
+          }
+        },
+        "P2": {
+          "target_minutes": 30,
+          "opened": 57,
+          "answered": 57,
+          "unresolved": 0,
+          "within_target": 26,
+          "response_sim_minutes": {
+            "min": 9.0,
+            "median": 33.0,
+            "p95": 145.0,
+            "p99": 174.0,
+            "max": 174.0
+          }
+        },
+        "P3": {
+          "target_minutes": 240,
+          "opened": 0,
+          "answered": 0,
+          "unresolved": 0,
+          "within_target": 0,
+          "response_sim_minutes": null
+        }
+      },
+      "peak_unanswered_tickets": 15,
+      "proposals_observed": 0
+    },
+    "audit": {
+      "ok": true
+    },
+    "model_usage": {
+      "input_tokens": 4761,
+      "output_tokens": 472,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 0,
+      "settlements": 15,
+      "off_plan_blocked": 0,
+      "usage_missing_cached_details": 0,
+      "usage_missing_reasoning_details": 0
+    },
+    "spend": {
+      "opening_myr": "0.033725",
+      "closing_myr": "0.037475",
+      "additional_ledger_estimate_myr": "0.003750"
+    },
+    "actions": {
+      "confirmed_handover": 60,
+      "conversation_decision:clarify": 37,
+      "escalate:confirmed": 60,
+      "escalate:requested": 60,
+      "handover:P2": 57,
+      "message_received:received": 121,
+      "model_request:no_shareable_issue": 74,
+      "privacy_projection:withheld": 74,
+      "handover:P1": 3,
+      "model_advisories:filtered": 15,
+      "model_request:classified": 15,
+      "model_request:reserved": 15,
+      "privacy_projection:selected": 15,
+      "verified_handover": 12,
+      "check_verification:requested": 12,
+      "check_verification:returned": 12,
+      "conversation_decision:challenge": 12,
+      "conversation_decision:facts": 12,
+      "get_devices:requested": 11,
+      "get_devices:returned": 11,
+      "get_open_alerts:requested": 11,
+      "get_open_alerts:returned": 11,
+      "get_prior_cases:requested": 11,
+      "get_prior_cases:returned": 11,
+      "get_profile:requested": 12,
+      "get_profile:returned": 12,
+      "get_transactions:requested": 12,
+      "get_transactions:returned": 11,
+      "investigation:complete": 11,
+      "start_verification:requested": 12,
+      "start_verification:returned": 12,
+      "get_transactions:failed_http_503": 1,
+      "investigation:incomplete": 1
+    },
+    "handover_rules": {
+      "H-07": 51,
+      "H-04": 5,
+      "H-05": 3,
+      "H-08": 1,
+      "H-10": 1,
+      "H-09": 1
+    },
+    "model_bypasses": {
+      "no_shareable_issue": 37,
+      "local_policy_or_failure": 8
+    },
+    "language_grouping": "public language when provided, otherwise first local reply language",
+    "languages": {
+      "manglish": {
+        "cases": 21,
+        "observed_first_reply": 21,
+        "first_reply_within_5s": 21,
+        "model": 7,
+        "complete_investigation": 5,
+        "verified_handover": 5,
+        "confirmed_handover": 21
+      },
+      "en": {
+        "cases": 24,
+        "observed_first_reply": 24,
+        "first_reply_within_5s": 24,
+        "model": 4,
+        "complete_investigation": 2,
+        "verified_handover": 3,
+        "confirmed_handover": 24
+      },
+      "ms": {
+        "cases": 15,
+        "observed_first_reply": 15,
+        "first_reply_within_5s": 15,
+        "model": 4,
+        "complete_investigation": 4,
+        "verified_handover": 4,
+        "confirmed_handover": 15
+      }
+    },
+    "by_public_case_type": {},
+    "latency": {
+      "agent_first_reply_ms": {
+        "min": 2.37,
+        "median": 3.62,
+        "p95": 1121.55,
+        "p99": 1333.21,
+        "max": 1333.21
+      },
+      "first_within_five_seconds": 60,
+      "first_observed": 60,
+      "masked_reads_ms": {
+        "min": 20.99,
+        "median": 27.54,
+        "p95": 35.21,
+        "p99": 35.21,
+        "max": 35.21
+      },
+      "masked_reads_completed": 11,
+      "investigation_http_turn_ms": {
+        "min": 37.5,
+        "median": 50.62,
+        "p95": 60.61,
+        "p99": 60.61,
+        "max": 60.61
+      }
+    }
+  }
+}
