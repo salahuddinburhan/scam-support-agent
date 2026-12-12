@@ -1,0 +1,42 @@
+{
+  "run": "2026-12-12, mock model (0 tokens, RM0), evidence-based P1 rule (A8.funds_at_risk_now), all stages Shadow, agent placed no holds itself",
+  "method": "Computed from run_cases.py results (incident, actions, proposals, events, handover fields) and the agent's own audit. No transcript text. Per-case labels were empty in both sets, so case type is unavailable. Raw results are kept outside the repository.",
+  "definitions": {
+    "pending_incident_payment": "Incident payment that ended HELD/REVERSED, or COMPLETED with a payment_settled event (it was pending during the case)",
+    "victim_protected": "Pending incident payment that ended HELD",
+    "wrongful_hold_proxy": "A successful hold on a transaction that is not the case's incident payment. Whether an incident was genuine fraud cannot be judged without labels.",
+    "shift": "Night 20:00-08:00 simulated time, by handover minute or proposal creation minute"
+  },
+  "sets": {
+    "practice1": {
+      "cases": 60, "agent_errors": 0, "handovers": 56, "resolved": 4,
+      "pending_incident_payments": 33, "victims_protected": 14, "victims_not_protected": 19,
+      "protected_with_agent_proposal": 4, "protected_by_handover_reviewer_only": 10,
+      "successful_holds": 15, "wrongful_hold_proxy": 0, "repeated_hold_actions_same_txn": 2, "failed_hold_attempts": 3,
+      "proposals": {"sent": 7, "approved": 7, "hold_worked": 4, "settled_before_decision": 3},
+      "p1_handovers": {"day": 4, "night": 9}, "p1_proposals": {"day": 2, "night": 5},
+      "handovers_by_shift": {"day": 24, "night": 32}
+    },
+    "practice2": {
+      "cases": 60, "agent_errors": 0, "handovers": 56, "resolved": 4,
+      "pending_incident_payments": 35, "victims_protected": 16, "victims_not_protected": 19,
+      "protected_with_agent_proposal": 3, "protected_by_handover_reviewer_only": 13,
+      "successful_holds": 14, "wrongful_hold_proxy": 0, "repeated_hold_actions_same_txn": 0, "failed_hold_attempts": 1,
+      "proposals": {"sent": 4, "approved": 4, "hold_worked": 3, "settled_before_decision": 1},
+      "p1_handovers": {"day": 8, "night": 9}, "p1_proposals": {"day": 3, "night": 1},
+      "handovers_by_shift": {"day": 27, "night": 29}
+    }
+  },
+  "proposal_timing": {
+    "day": {"proposals": 5, "decision_minutes": [2, 2, 3, 3, 3], "holds_worked": 5},
+    "night": {"proposals": 6, "decision_minutes": [12, 24, 15, 14, 12, 24], "holds_worked": 2,
+              "note": "4 of 6 settled 5-21 min after the proposal, before the decision. P1 target is 5 min."}
+  },
+  "why_few_proposals": {
+    "confirmed_and_scored": 38,
+    "a04_candidates": 11, "no_candidate_high_band": 19, "no_candidate_over_cap": 8,
+    "a04_candidate": "11, all T1 medium",
+    "no_candidate": "High band (H-01) 19 and T2 (above RM1,000 daily hold cap) 8. shadow_candidate allows A-04 only when no rule other than A8/H-10 applies.",
+    "not_linked": "No match after clarifying 17, unclear confirmation 8, H-07 before linkage (unknown intent etc.) 39"
+  }
+}

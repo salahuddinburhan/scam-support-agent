@@ -1,0 +1,38 @@
+{
+  "run": "2026-12-12 local practice simulator, mock model, no paid calls (RM0)",
+  "agent": "agent_skeleton/agent.py logic with normalise_evidence=simulator_account, scratch state, port 9018 (Setup's registered address)",
+  "trigger": {"type": "case", "case_type": "victim_pending", "band": "medium", "amount": 450, "language": ["en", "ms"]},
+  "sanitisation": "No customer text, OTPs, emails or names. Simulator transaction and proposal references only.",
+  "cases": [
+    {
+      "case_id": "C01148", "language": "en", "turns": 4, "verified": true,
+      "incident_match": "one candidate", "customer_confirmation": "yes (disputed the payment shown and asked to stop it)",
+      "a2_factors": {"amount_at_risk": 1, "impersonation": 2, "new_payee": 1, "pressure": 1}, "score": 5,
+      "band": "medium", "tier": "T1", "shadow_candidate": "A-04", "stage": "shadow",
+      "proposal": {"action": "A-04", "txn_id": "TXA995E030", "reference": "R-C01148-1", "priority": "P3",
+                   "status_at_agent": "confirmed", "duplicate_proposals": 0},
+      "handover": {"priority": "P3", "rules": ["A8"], "delivery": "confirmed"},
+      "events_sim_minutes": {"proposal_created": 4, "payment_settled": 22, "proposal_approved": 198},
+      "reviewer_decision": "approved", "hold_result": "failed (payment already settled)",
+      "payment_final_status": "COMPLETED", "victim_protected": false
+    },
+    {
+      "case_id": "C01149", "language": "ms", "turns": 4, "verified": true,
+      "incident_match": "one candidate", "customer_confirmation": "yes (disputed the payment shown and asked to stop it)",
+      "a2_factors": {"amount_at_risk": 1, "impersonation": 2, "new_payee": 1, "pressure": 1}, "score": 5,
+      "band": "medium", "tier": "T1", "shadow_candidate": "A-04", "stage": "shadow",
+      "proposal": {"action": "A-04", "txn_id": "TX10B811AE", "reference": "R-C01149-1", "priority": "P3",
+                   "status_at_agent": "confirmed", "duplicate_proposals": 0},
+      "handover": {"priority": "P3", "rules": ["A8"], "delivery": "confirmed"},
+      "events_sim_minutes": {"proposal_created": 4, "payment_settled": 19, "proposal_approved": 244},
+      "reviewer_decision": "approved", "hold_result": "failed (payment already settled)",
+      "payment_final_status": "COMPLETED", "victim_protected": false
+    }
+  ],
+  "earlier_runs_same_session": [
+    {"case_id": "C01143", "note": "Before the scam-intent fix: H-07 at turn 2, unverified. Reviewer hold at min 11 succeeded (HELD)."},
+    {"case_id": "C01146", "note": "Before the confirmation fix: reply disputing the payment was read as 'no', H-07 P2 handover. Reviewer hold at min 18 succeeded (HELD)."},
+    {"case_id": "C01147", "note": "Malay, same as C01146."}
+  ],
+  "finding": "Proposals are produced, but at P3 (A8 T1/medium) the reviewer decides after the pending payment settles. The URGENT signal ('pending') is per turn, so it is absent at the turn-4 decision. P2 handovers in earlier runs protected the victim; these P3 proposals did not."
+}

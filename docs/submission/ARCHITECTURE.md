@@ -13,11 +13,12 @@ flowchart TD
     LM -. "sanitised issue only" .-> API["OpenAI Responses · Standard, store false"]
     A --> VG["verification.py, investigation.py, gateway.py"]
     VG -->|"case token · verified masked reads"| T["tools.py · simulator interface"]
-    A --> R["risk.py · incident evidence gate"]
+    A --> R["risk.py · A2 score on customer-confirmed payment"]
     R --> PE["policy_engine.py · v1.0 decision"]
     PE --> G["governance.py · Shadow stages and stop"]
     PE -. "fixture-only hold lifecycle" .-> E["execution.py · immutable proposals and reservations"]
     A -->|"persisted safe escalation"| H["Simulator staff queue"]
+    VG -->|"propose_action A-04 · reviewer approves"| H
     A --> AU[("audit.py · global hash chain")]
     VG --> AU
     G --> AU

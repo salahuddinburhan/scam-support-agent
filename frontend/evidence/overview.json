@@ -1,0 +1,16 @@
+{
+  "practice": [
+    {"label": "Practice 1", "attempted": 60, "completed": 60, "p1": 13, "p2": 43, "p3": 0, "proposed": 7, "approved": 7, "rejected": 0, "holdSucceeded": 4, "holdFailed": 3},
+    {"label": "Practice 2", "attempted": 60, "completed": 60, "p1": 17, "p2": 39, "p3": 0, "proposed": 4, "approved": 4, "rejected": 0, "holdSucceeded": 3, "holdFailed": 1}
+  ],
+  "fixture": {"pairs": 34, "baselineEligible": 2, "candidateEligible": 7},
+  "shifts": {
+    "run": "12 December 2026",
+    "sets": [
+      {"label": "Practice 1", "pending": 33, "held": 14, "notHeld": 19, "heldAfterProposal": 4, "wrongPayment": 0, "p1Day": 4, "p1Night": 9},
+      {"label": "Practice 2", "pending": 35, "held": 16, "notHeld": 19, "heldAfterProposal": 3, "wrongPayment": 0, "p1Day": 8, "p1Night": 9}
+    ],
+    "timing": {"day": {"minutes": [2, 2, 3, 3, 3], "held": 5}, "night": {"minutes": [12, 24, 15, 14, 12, 24], "held": 2}},
+    "funnel": {"confirmed": 38, "candidates": 11, "highBand": 19, "overCap": 8, "approved": 11, "worked": 7}
+  }
+}

@@ -43,7 +43,7 @@ def classification(rel):
 
 
 def local_secret_values():
-    keys = {"MODEL_API_KEY", "OPENAI_API_KEY", "SIM_TOKEN", "PARAPHRASE_KEY"}
+    keys = {"MODEL_API_KEY", "OPENAI_API_KEY", "SIM_TOKEN", "ASSESSMENT_SIM_TOKEN", "PARAPHRASE_KEY"}
     values = {name: os.environ.get(name, "") for name in keys}
     path = ROOT / ".env"
     if path.is_file():

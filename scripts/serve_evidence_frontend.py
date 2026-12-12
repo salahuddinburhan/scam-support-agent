@@ -10,7 +10,22 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 
 from service import setting
 
-PAGE = Path(__file__).resolve().parents[1] / "docs/submission/evidence.html"
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = ROOT / "docs/submission/evidence.html"
+DASHBOARD_CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; "
+                 "img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
+DASHBOARD_ASSETS = {
+    "/dashboard": ("index.html", "text/html"),
+    "/dashboard/": ("index.html", "text/html"),
+    "/dashboard/assets/dashboard.css": ("assets/dashboard.css", "text/css"),
+    "/dashboard/src/app.js": ("src/app.js", "text/javascript"),
+    "/dashboard/src/components.js": ("src/components.js", "text/javascript"),
+    "/dashboard/src/data.js": ("src/data.js", "text/javascript"),
+    "/dashboard/src/analytics.js": ("src/analytics.js", "text/javascript"),
+    "/dashboard/src/charts.js": ("src/charts.js", "text/javascript"),
+    "/dashboard/evidence/overview.json": ("evidence/overview.json", "application/json"),
+    "/dashboard/evidence/analytics.json": ("evidence/analytics.json", "application/json"),
+}
 ACTION = re.compile(r"A-(?:0[1-9]|1[01])")
 
 
@@ -27,7 +42,10 @@ def status(agent_port, token):
     def get(route):
         request = Request(f"http://127.0.0.1:{agent_port}{route}", headers={"X-Sim-Token": token})
         with transport.open(request, timeout=2) as response:
-            return json.loads(response.read(65537))
+            raw = response.read(65537)
+            if len(raw) > 65536:
+                raise ValueError("Agent status response exceeds its size limit")
+            return json.loads(raw)
 
     policy, stages, audit = (get(route) for route in ("/policy", "/stages", "/audit/verify"))
     if (type(policy) is not dict or type(stages) is not dict or type(audit) is not dict
@@ -51,6 +69,13 @@ def serve_frontend(port, agent_port):
                 return self.send_error(403)
             if self.path == "/":
                 return self.send_data(200, PAGE.read_bytes(), "text/html; charset=utf-8")
+            if self.path in DASHBOARD_ASSETS:
+                relative_path, kind = DASHBOARD_ASSETS[self.path]
+                try:
+                    asset = (ROOT / "frontend" / relative_path).read_bytes()
+                except OSError:
+                    return self.send_error(404)
+                return self.send_data(200, asset, f"{kind}; charset=utf-8", csp=DASHBOARD_CSP)
             if self.path != "/status":
                 return self.send_error(404)
             try:
@@ -59,11 +84,13 @@ def serve_frontend(port, agent_port):
                 return self.send_data(503, b'{"unavailable":true}', "application/json")
             self.send_data(200, json.dumps(data).encode(), "application/json")
 
-        def send_data(self, code, data, kind):
+        def send_data(self, code, data, kind, *, csp=None):
             self.send_response(code)
             self.send_header("Content-Type", kind)
             self.send_header("Cache-Control", "no-store")
             self.send_header("X-Content-Type-Options", "nosniff")
+            if csp:
+                self.send_header("Content-Security-Policy", csp)
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
             self.wfile.write(data)

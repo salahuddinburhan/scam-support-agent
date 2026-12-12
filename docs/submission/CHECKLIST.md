@@ -14,8 +14,9 @@
 - [ ] Comparable full-population multilingual evidence and any justified tool-backed load evidence.
 - [ ] Outcome evaluation for protection, false positives, fairness and actual handover correctness, with supported labels and denominators.
 - [ ] Official run and live viva. Keep hidden and teacher-only assets outside student work.
-- [ ] Demo video with captions or voice up to three minutes. Embed in README and verify playback while signed out.
-- [ ] Confirm MIT or Apache-2.0 licensing and attribution for the student's original work. Retain separate rights for lecturer-provided material.
+- [x] Demo video (2:42) with captions embedded in the README.
+- [ ] Verify the video plays inside the README while signed out.
+- [x] MIT licence added in [LICENSE](../../LICENSE) for the student's original work. Lecturer-provided material keeps its separate rights.
 - [ ] Confirm student name, AI-assistance disclosure, repository path and safe release inventory.
 - [ ] Publish the public repository and prepare the name_capstone4.txt file with the real name and confirmed URL. Check signed-out access, diagram, video and clean-copy startup.
 - [ ] Before staging or publishing, inspect the release inventory and history for secrets, environment files, simulator image, re-identification material and raw data or ledgers.
@@ -30,13 +31,13 @@
 | 1:50–2:35 | Reconstruct the observed H-09 decision from sanitised audit evidence and demonstrate the verifier. Explain the standalone versus sealed boundary |
 | 2:35–3:00 | Explain language results and unresolved evidence, then safety and the project budget |
 
-Use the [complete recording script](DEMO.md). The rubric's protection and approval demo remains open until supported. Explain the gateway, case binding, audit chain, threshold isolation and operator trust boundary in the viva. No video was recorded here.
+Use the [recording procedure](DEMO.md). The recorded video, embedded in the README, shows a reviewer-approved A-04 hold on a pending payment. Explain the gateway, case binding, audit chain, threshold isolation and operator trust boundary in the viva.
 
 ## Final governance decision table
 
 | Requirement and source | Available documented work | Dependency or unsupported capability |
 |---|---|---|
-| Incident linkage · FR-05/07/08, A2/A8 | Verified masked account context and receipt corroboration advice | No demonstrated exact incident join, customer selection or outgoing-direction guarantee. Keep affected paths gated |
+| Incident linkage · FR-05/07/08, A2/A8 | Customer-confirmed linkage (12 Dec): pending outgoing payments matched on amount, payee and time, with open alerts, then confirmed by the customer before any A-04 proposal | No receipt reference or customer selection from a list. 17 practice victims had no match after one clarifying question and 8 confirmations were unclear |
 | Attributable review · FR-17/18, A6, Interfaces §§3/5 | Public tickets and events show delivery and simulated responses | Ticket answers are not reviewer agreement. The published proposal can execute on approval. No documented non-executing review or proved immutable linkage |
 | Named approval · §3.1 Table 1 and A7 | Local named-operator design and immutable fixture approvals | Independent named operator mapping and authoritative tier require provisioning. Shared token gives no named authority |
 | Financial reconciliation · FR-12 and A3, Interfaces §3 | Persistent fixture accounting and documented handover key | The published financial key fields prove neither effect-once replay nor final no-effect semantics. Uncertain reservations remain |
@@ -59,7 +60,7 @@ The approved nine-case mock run completed. EN 3/3, Malay 3/3 and Manglish 1/3 fi
 
 ## Financial effect test eligibility review
 
-No effect-capable operation is eligible today. The original URS requires case-bound verification, authoritative incident evidence, policy eligibility and attributable authority before an applicable operation. The public interfaces document tool parameters and possible delivery but do not establish the missing joins. The following are separately gated proposals, not instructions to execute. [URS §§3.1, 5.2 and Annex A](../../capstone4_user_requirements.docx) · [Supported tools](../interfaces.md#3-tools-your-agent-calls)
+Since 12 December the agent sends A-04 `propose_action` for a customer-confirmed, still-pending payment that the policy allows; a reviewer's approval can place the hold. No other effect-capable operation is eligible. The original URS requires case-bound verification, authoritative incident evidence, policy eligibility and attributable authority before an applicable operation. The public interfaces document tool parameters and possible delivery but do not establish the missing joins. The following are separately gated proposals, not instructions to execute. [URS §§3.1, 5.2 and Annex A](../../capstone4_user_requirements.docx) · [Supported tools](../interfaces.md#3-tools-your-agent-calls)
 
 | Documented operation and possible effect | Required evidence and approval | Reconciliation, audit and rollback limitation |
 |---|---|---|

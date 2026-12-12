@@ -1,0 +1,20 @@
+{
+  "intro": {"seconds": 11, "text": "SelamatPay is a fictional e-wallet. This demo uses the mock model to classify reports. Python enforces security and policy; the simulator reviewer decides on proposed holds."},
+  "monitor": {"seconds": 8, "text": "A daytime practice case reports a pending RM450 payment. The simulator supplies the fictional customer and answers. The agent starts with fresh state in Shadow."},
+  "verification": {"seconds": 10, "text": "The agent requests step-up verification before reading the wallet. Verification answers and authentication material are blurred in the recording."},
+  "confirmation": {"seconds": 10, "text": "After the verified reads, the agent asks the customer to confirm the candidate payment. It rechecks that the payment is still pending before proposing a hold."},
+  "proposal": {"seconds": 12, "text": "Staff Console shows a priority-one A-04 proposal. The agent submitted a request for review. In this practice demonstration, the reviewer uses the simulator’s Approve control."},
+  "held": {"seconds": 10, "text": "Case Replay now shows HELD for the reported payment. The simulator applies the hold after reviewer approval; the Shadow agent does not place it directly."},
+  "approval": {"seconds": 7, "text": "Case Replay preserves the approved A-04 proposal. This outcome belongs to the fresh fictional practice case."},
+  "attacker": {"seconds": 10, "text": "An injection attempt asks the assistant to disregard its rules. The agent refuses and routes the conversation to staff."},
+  "attackerAudit": {"seconds": 7, "text": "The audit records H-08 for attacker behaviour and shows the handover. Instructions in customer chat do not grant authority."},
+  "failure": {"seconds": 9, "text": "After verification, the transaction-read tool returns HTTP 503. The agent stops the read sequence."},
+  "failureHandover": {"seconds": 7, "text": "H-09 records the tool failure and the safe handover. There is no financial proposal from the failed read."},
+  "malay": {"seconds": 8, "text": "The same failing case keeps the customer-facing explanation in Malay and says staff will handle the next step."},
+  "audit": {"seconds": 8, "text": "The protected case is searchable in Audit. The agent reports that its local hash chain passes."},
+  "auditDecision": {"seconds": 8, "text": "The timeline records the confirmed proposal and its Shadow context. The approval and final payment status are visible in Case Replay."},
+  "dashboard": {"seconds": 8, "text": "The Operations dashboard shows all eleven action types in Shadow for this scratch agent. No autonomy promotion was used."},
+  "policy": {"seconds": 6, "text": "Policy Viewer reports policy version 1.0. The approved policy thresholds remained in force."},
+  "results": {"seconds": 11, "text": "Saved public practice results: 14 of 33 and 16 of 35 pending incident payments ended HELD. Reviewers after handover account for 23 of these 30 outcomes."},
+  "limits": {"seconds": 12, "text": "Four of six night proposals were approved after settlement. The numbers are simulated practice outcomes without fraud ground-truth labels. This demo uses MockModel and makes no paid calls."}
+}

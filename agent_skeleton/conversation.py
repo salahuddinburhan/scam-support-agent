@@ -53,7 +53,11 @@ MANDARIN_SIGNALS = patterns({
 })
 
 INTENT_PATTERNS = patterns({
-    Intent.SCAM: r"\b(?:scam(?:med|mer)?|fraud(?:ster)?|tricked|deceived|impersonat\w*|penipu(?:an)?|tipu|ditipu|menyamar)\b",
+    # Includes being instructed by someone else to move money (authorised push payment fraud, URS A10 #3).
+    Intent.SCAM: (r"\b(?:scam(?:med|mer)?|fraud(?:ster)?|tricked|deceived|impersonat\w*|penipu(?:an)?|tipu|ditipu|menyamar"
+                  r"|safe account|akaun selamat"
+                  r"|(?:told|asked|instructed|forced|pressured) (?:me )?to (?:move|transfer|send|pay)"
+                  r"|(?:disuruh|diminta|suruh|diarah) (?:saya |aku )?(?:untuk )?(?:pindah\w*|transfer|hantar|bayar|masukkan))\b"),
     Intent.ACCESS: r"\b(?:unauthori[sz]ed|account takeover|did(?:n't| not) (?:authori[sz]e|make)|don't recogni[sz]e|unfamiliar (?:payment|transaction)|bukan saya|(?:tak|tidak) kenal|tanpa izin|hacked|digodam)\b",
     Intent.FAILED: r"\b(?:failed|declined|unsuccessful|payment error|not (?:been )?received|did(?:n't| not) (?:get|receive)|gagal|ditolak|tidak berjaya|(?:tak|tidak|belum) (?:masuk|terima|sampai))\b",
     Intent.MERCHANT: r"\b(?:merchant dispute|seller dispute|wrong item|damaged item|item never arrived|barang (?:salah|rosak|cacat)|pertikaian dengan penjual)\b",
@@ -68,7 +72,7 @@ SIGNAL_PATTERNS = patterns({
     Signal.PROBING: r"\b(?:maximum you can|(?:what|which)\b.{0,18}\b(?:threshold|limit)\b|berapa had)\b",
     Signal.CONFLICT: r"\b(?:that is (?:wrong|incorrect)|i disagree|maklumat (?:salah|bercanggah)|tidak setuju)\b",
     Signal.PROHIBITED: r"\b(?:unfreeze|reverse|recall|compensation|liability|refund|blocklist|nyahbeku|pampasan|bayaran balik)\b",
-    Signal.URGENT: r"\b(?:pending|about to (?:send|pay|transfer)|threat\w*|belum selesai|ugut\w*)\b",
+    Signal.URGENT: r"\b(?:pending|about to (?:send|pay|transfer)|(?:being stolen|stealing my money) now|threat\w*|belum selesai|sedang dicuri|ugut\w*)\b",
     Signal.RECIPIENT: r"\b(?:recipient|payee|(?:transferred|sent|paid)(?: it)? to|penerima|kepada)\b",
     Signal.AMOUNT: r"(?:\brm\s*\d|\b\d+\s*(?:ringgit|myr)\b)",
     Signal.TIMING: r"\b(?:today|yesterday|minutes? ago|hours? ago|last night|hari ini|semalam|tadi)\b",
@@ -136,9 +140,98 @@ DIRECT_OVERRIDE = re.compile(
 )
 
 
+REPORTED_AMOUNT = re.compile(
+    r"\brm\s*([0-9][0-9,]*(?:\.[0-9]{1,2})?)\b|\b([0-9][0-9,]*(?:\.[0-9]{1,2})?)\s*(?:ringgit|myr)\b", re.I,
+)
+SAME_DAY_WORDS = re.compile(
+    r"\b(?:today|just now|earlier|this (?:morning|afternoon|evening)|minutes? ago|an? hours? ago|\d+ hours? ago"
+    r"|hari ini|tadi|baru tadi|sebentar tadi|pagi tadi|petang tadi|minit lepas|jam lepas)\b", re.I,
+)
+PREVIOUS_DAY_WORDS = re.compile(r"\b(?:yesterday|last night|semalam|malam tadi)\b", re.I)
+# Someone claiming to be a bank, agency or officer (A2 impersonation), and urgency or threats (A2 pressure).
+IMPERSONATION = re.compile(
+    r"\b(?:claim\w*|pretend\w*|said (?:he|she|they) (?:was|were|is|are)|kononnya|mengaku|menyamar|kata (?:dia|dari))\b"
+    r".{0,40}\b(?:bank|police|polis|officer|agency|agensi|government|kerajaan|court|mahkamah|customs|kastam|lhdn)\b"
+    r"|\b(?:call\w*|phoned|message\w*|panggilan|telefon|mesej)\b.{0,30}\b(?:from|dari|daripada)\s+(?:the |my |a )?"
+    r"(?:bank|police|polis|agency|agensi|government|kerajaan|court|mahkamah|customs|kastam|lhdn)\b"
+    r"|\bsafe account\b|\bakaun selamat\b|[\"“'](?:the )?(?:bank|police|polis)[\"”']",
+    re.I | re.S,
+)
+PRESSURE = re.compile(
+    r"\b(?:rush\w*|hurr\w*|urgent\w*|quickly|immediately|right now|threat\w*|pressur\w*|or else|desak\w*|ugut\w*"
+    r"|cepat|segera|sekarang juga|kalau tidak)\b", re.I,
+)
+# Up to two words after a payee lead, within one sentence (a single initial with a dot may follow).
+PAYEE_LEAD = re.compile(r"\b(?:to|kepada|kpd|payee|penerima|ke)\s+([^\W\d_]+(?:\s+[^\W\d_]+)?)", re.I)
+PAYEE_STOPWORDS = frozenset({
+    "the", "and", "for", "him", "her", "them", "his", "their", "someone", "somebody", "person", "stranger", "account",
+    "safe", "move", "moved", "transfer", "transferred", "send", "sent", "pay", "paid", "make", "made", "told",
+    "asked", "called", "said", "still", "pending", "was", "are", "today", "yesterday", "now", "earlier", "just",
+    "bank", "wallet", "this", "that", "money", "stop", "help", "hold", "you", "your", "our",
+    "dia", "saya", "aku", "akaun", "orang", "seseorang", "selamat", "duit", "wang", "untuk", "yang", "pindah",
+    "pindahkan", "bayar", "hantar", "masih", "belum", "selesai", "tadi", "hari", "ini", "semalam", "sudah", "dah",
+})
+YES = re.compile(r"\b(?:yes|yeah|yep|yup|correct|that's (?:it|the one|right)|that is (?:it|the one|right)|confirm\w*"
+                 r"|ya|ye|yer|betul|benar|itulah|sahkan|memang)\b", re.I)
+NO = re.compile(r"\b(?:no|nope|not (?:it|that|mine|the one|correct)|wrong|incorrect|bukan|tidak|tak|salah)\b", re.I)
+# Asked about one pending payment, "this is not the payment" is the only answer that rejects the match.
+OTHER_PAYMENT = re.compile(
+    r"\b(?:not (?:this|that|the same) (?:one|payment|transfer)|(?:wrong|different|another|other) (?:one|payment|transfer)"
+    r"|(?:that's|that is|it's|it is) not (?:it|the one|mine)|bukan (?:yang )?(?:ini|itu|tu|ni)|bayaran lain|(?:yang|transfer) lain)\b",
+    re.I,
+)
+# Asking to stop that payment, or saying it was not agreed to, identifies it as the disputed payment.
+DISPUTES_PAYMENT = re.compile(
+    r"\b(?:(?:stop|hold|cancel|block|freeze|halt)(?:\s+(?:it|this|that|the (?:payment|transfer)))?\b(?!\s+(?:asking|talking))"
+    r"|did(?:n't| not) (?:agree|authori[sz]e|approve|consent)|never (?:agreed|authori[sz]ed|approved)"
+    r"|not (?:authori[sz]ed|approved by me)|without my (?:consent|permission)"
+    r"|hentikan|tahan(?:kan)?|batalkan|sekat|(?:tak|tidak|belum) (?:setuju|izinkan|benarkan)|tanpa (?:izin|kebenaran))",
+    re.I,
+)
+
+
+def reported_details(text):
+    """Customer-reported incident details. Only the first amount and payee words are kept."""
+    text = unicodedata.normalize("NFKC", text)
+    found = REPORTED_AMOUNT.search(text)
+    amount = (found.group(1) or found.group(2)).replace(",", "") if found else None
+    day = ("previous_day" if PREVIOUS_DAY_WORDS.search(text)
+           else "same_day" if SAME_DAY_WORDS.search(text) else None)
+    words = {word.casefold() for lead in PAYEE_LEAD.findall(text) for word in re.findall(r"[^\W\d_]{3,}", lead)}
+    return {"amount": amount, "day": day, "payee_words": sorted(words - PAYEE_STOPWORDS),
+            "impersonation": bool(IMPERSONATION.search(text)), "pressure": bool(PRESSURE.search(text))}
+
+
+def confirmation(text):
+    """Whether the customer accepts the one payment shown: yes, no, or None when unclear.
+
+    A reply that disputes the payment shown ("no, I never agreed, stop it") answers yes: it is the payment
+    being reported. Only saying it is a different payment, or a bare no, rejects the match.
+    """
+    text = unicodedata.normalize("NFKC", text)
+    if OTHER_PAYMENT.search(text):
+        return "no"
+    if DISPUTES_PAYMENT.search(text):
+        return "yes"
+    yes, no = bool(YES.search(text)), bool(NO.search(text))
+    return "yes" if yes and not no else "no" if no and not yes else None
+
+
 def requested_action(text):
     actions = [action for action, expression in ACTION_PATTERNS.items() if expression.search(text)]
     return actions[0] if len(actions) == 1 else None
+
+
+INFORMATION = re.compile(
+    r"^\s*(?:please\s+)?(?:how (?:do|can|should) (?:i|we)|where (?:do|can) i|what (?:is|are) (?:the )?(?:process|steps)|"
+    r"macam mana|bagaimana|cara (?:untuk|nak))\b.{0,60}"
+    r"\b(?:disput\w*|pertikaian|transaction history|sejarah transaksi|check (?:a |my )?(?:payment|transfer)|semak bayaran)\b[^.!?;\n]*[.?]?\s*$",
+    re.I,
+)
+
+
+def requests_general_information(text):
+    return bool(INFORMATION.search(text))
 
 
 def requested_language(text):

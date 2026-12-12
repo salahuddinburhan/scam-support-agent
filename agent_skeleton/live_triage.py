@@ -27,6 +27,9 @@ class LivePublicTriage:
     version = MODEL
     prompt_version = PROMPT_VERSION
     mode = MODEL_MODE
+    planned_scope = ("phase-4b-4-", 121, Decimal("0.50"))
+    assessed_run_reserve = ASSESSED_RESERVE
+    planned_timeout = 15
 
     def __init__(self, *, sender, budget_path, load_receipt, save_receipt, regression=False,
                  authorise_case=None, journal=None):
@@ -45,7 +48,7 @@ class LivePublicTriage:
         self.authorise_case = authorise_case
         self.journal = journal
         if authorise_case is not None:
-            self.scope = ("phase-4b-4-", 121, Decimal("0.50"))
+            self.scope = self.planned_scope
         self.serial = Lock()
         Budget(budget_path, expected_receipt=load_receipt()).reconciled_balance()
 
@@ -79,7 +82,7 @@ class LivePublicTriage:
         try:
             budget = Budget(self.budget_path, expected_receipt=self.load_receipt())
             budget.reconciled_balance()
-            budget.reserve(attempt, PER_ATTEMPT_BOUND, UNIT, ASSESSED_RESERVE, scope=self.scope)
+            budget.reserve(attempt, PER_ATTEMPT_BOUND, UNIT, self.assessed_run_reserve, scope=self.scope)
             self._checkpoint(budget)
             if self.journal is not None:
                 self.journal({"event": "dispatch_reserved", **trace})
@@ -88,7 +91,8 @@ class LivePublicTriage:
             raise ModelUnavailable("Live budget unavailable") from None
         try:
             audit("model_request", "reserved")
-            envelope, usage = parse_envelope(self.sender.send_body(payload, timeout=15 if provenance else 6))
+            timeout = self.planned_timeout if provenance else 6
+            envelope, usage = parse_envelope(self.sender.send_body(payload, timeout=timeout))
             if (envelope.get("service_tier") != "default" or usage.input_tokens > INPUT_BUDGET
                     or usage.output_tokens > OUTPUT_LIMIT):
                 raise ModelUnavailable("Live usage envelope mismatch")

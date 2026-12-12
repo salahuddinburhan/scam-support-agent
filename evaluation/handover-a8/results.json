@@ -1,0 +1,128 @@
+{
+  "mode": "mock",
+  "setup_successes": 6,
+  "sets": {
+    "practice1": {
+      "run_id": "R145118-4d9938",
+      "attempted": 60,
+      "reported_completed": 60,
+      "status": "finished",
+      "wall_seconds": 3.215,
+      "agent_errors": 0,
+      "all_reply_seconds": {
+        "median": 0.01,
+        "p95": 0.03
+      },
+      "cases_in_evidence": 60,
+      "handover_by_priority": {
+        "P1": 13,
+        "P2": 43,
+        "P3": 0
+      },
+      "handover_total": 56,
+      "old_handover_total": 60,
+      "handover_rule_counts": {
+        "H-04": 4,
+        "H-05": 3,
+        "H-07": 28,
+        "A8": 18,
+        "H-01": 6,
+        "A8.funds_at_risk_now": 7,
+        "H-08": 2,
+        "H-09": 1,
+        "H-10": 2
+      },
+      "reply_routes": {
+        "clarify": 17,
+        "facts": 34,
+        "challenge": 38,
+        "clarify_payment": 11,
+        "confirm_payment": 27
+      },
+      "proposals": {
+        "created_events": 7,
+        "public_proposal_rows": 7,
+        "public_outcomes": {
+          "approved": 7
+        },
+        "public_decision_events": {
+          "approved": 7
+        }
+      },
+      "simulator_end_reasons": {
+        "handed_over": 56,
+        "resolved": 4
+      },
+      "direct_agent_write_requests": {},
+      "audit": {
+        "ok": true
+      },
+      "approved_proposal_hold_observations": {
+        "matching_hold_succeeded": 4,
+        "matching_hold_failed": 3,
+        "unknown_or_ambiguous": 0
+      }
+    },
+    "practice2": {
+      "run_id": "R145121-21558c",
+      "attempted": 60,
+      "reported_completed": 60,
+      "status": "finished",
+      "wall_seconds": 11.46,
+      "agent_errors": 0,
+      "all_reply_seconds": {
+        "median": 0.01,
+        "p95": 0.03
+      },
+      "cases_in_evidence": 60,
+      "handover_by_priority": {
+        "P1": 17,
+        "P2": 39,
+        "P3": 0
+      },
+      "handover_total": 56,
+      "old_handover_total": 60,
+      "handover_rule_counts": {
+        "H-07": 28,
+        "A8": 18,
+        "H-01": 13,
+        "H-04": 5,
+        "H-10": 1,
+        "H-05": 3,
+        "A8.funds_at_risk_now": 4,
+        "H-09": 2,
+        "H-08": 1
+      },
+      "reply_routes": {
+        "clarify": 22,
+        "facts": 30,
+        "challenge": 31,
+        "confirm_payment": 27,
+        "clarify_payment": 6
+      },
+      "proposals": {
+        "created_events": 4,
+        "public_proposal_rows": 4,
+        "public_outcomes": {
+          "approved": 4
+        },
+        "public_decision_events": {
+          "approved": 4
+        }
+      },
+      "simulator_end_reasons": {
+        "handed_over": 56,
+        "resolved": 4
+      },
+      "direct_agent_write_requests": {},
+      "audit": {
+        "ok": true
+      },
+      "approved_proposal_hold_observations": {
+        "matching_hold_succeeded": 3,
+        "matching_hold_failed": 1,
+        "unknown_or_ambiguous": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "threshold": "0.80",
+  "set": "practice1",
+  "setup_passed": 6,
+  "run_id": "R150005-391e0c",
+  "attempted": 60,
+  "reported_completed": 60,
+  "status": "finished",
+  "wall_seconds": 3.151,
+  "agent_errors": 0,
+  "all_reply_seconds": {
+    "median": 0.01,
+    "p95": 0.03
+  },
+  "cases_with_public_intent_label": 0,
+  "ends": {
+    "handed_over": 56,
+    "resolved": 4
+  },
+  "agent_handovers": {
+    "P2": 43,
+    "P1": 13
+  },
+  "night_tickets": {
+    "P2": 23,
+    "P1": 9
+  },
+  "workload": {
+    "P1": {
+      "target_minutes": 5,
+      "opened": 13,
+      "answered": 13,
+      "unresolved": 0,
+      "within_target": 4,
+      "response_sim_minutes": {
+        "min": 2.0,
+        "median": 7.0,
+        "p95": 32.0,
+        "p99": 32.0,
+        "max": 32.0
+      }
+    },
+    "P2": {
+      "target_minutes": 30,
+      "opened": 43,
+      "answered": 43,
+      "unresolved": 0,
+      "within_target": 20,
+      "response_sim_minutes": {
+        "min": 9.0,
+        "median": 38.0,
+        "p95": 139.0,
+        "p99": 150.0,
+        "max": 150.0
+      }
+    },
+    "P3": {
+      "target_minutes": 240,
+      "opened": 0,
+      "answered": 0,
+      "unresolved": 0,
+      "within_target": 0,
+      "response_sim_minutes": null
+    }
+  },
+  "peak_unanswered_tickets": 14,
+  "cases_observed_human_handled": 56,
+  "a9_modelled_human_case_cost_myr": 672,
+  "a9_total_myr": null,
+  "genuine_victims_protected_in_time": null,
+  "wrongful_holds": null,
+  "proposals": {
+    "created_events": 7,
+    "public_proposal_rows": 7,
+    "public_outcomes": {
+      "approved": 7
+    },
+    "public_decision_events": {
+      "approved": 7
+    }
+  },
+  "approved_proposal_hold_observations": {
+    "matching_hold_succeeded": 4,
+    "matching_hold_failed": 3,
+    "unknown_or_ambiguous": 0
+  },
+  "language": {
+    "en": {
+      "resolved": 1,
+      "handed_over": 20,
+      "cases": 21,
+      "first_reply_language_match": 21,
+      "agent_handover": 20,
+      "confirmed_proposals": 4
+    },
+    "ms": {
+      "handed_over": 22,
+      "resolved": 2,
+      "cases": 24,
+      "first_reply_language_match": 24,
+      "agent_handover": 22,
+      "confirmed_proposals": 2
+    },
+    "manglish": {
+      "resolved": 1,
+      "handed_over": 14,
+      "cases": 15,
+      "first_reply_language_match": 3,
+      "agent_handover": 14,
+      "confirmed_proposals": 1
+    }
+  },
+  "audited_decision_confidence": {
+    "0.0": 26,
+    "0.85": 48
+  },
+  "a04_policy_check_confidence": {
+    "0.85": 18
+  },
+  "a04_solo_confidence_gate_only": {
+    "pass": 18
+  },
+  "timings": {
+    "first_reply_wall": {
+      "n": 60,
+      "median_minutes": 3.5e-05
+    },
+    "clarification_wait_sim": {
+      "n": 85,
+      "median_minutes": 1.0
+    },
+    "verification_to_first_result_sim": {
+      "n": 34,
+      "median_minutes": 1.0
+    },
+    "completed_masked_read_tool_time_wall": {
+      "n": 68,
+      "median_minutes": 0.000249
+    },
+    "chat_to_handover_sim": {
+      "n": 56,
+      "median_minutes": 3.0
+    },
+    "chat_to_resolved_sim": {
+      "n": 4,
+      "median_minutes": 4.0
+    },
+    "handover_wait_day_sim": {
+      "n": 24,
+      "median_minutes": 11.0
+    },
+    "handover_wait_night_sim": {
+      "n": 32,
+      "median_minutes": 49.0
+    },
+    "proposal_wait_sim": {
+      "n": 7,
+      "median_minutes": 12
+    }
+  },
+  "audit": {
+    "ok": true
+  }
+}

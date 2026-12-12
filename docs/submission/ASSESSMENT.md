@@ -31,7 +31,21 @@ If the supplied image has not already been loaded, first use `docker load -i sel
 
 Open the documented local **Setup** screen only. Save the agent address and verify the six checks for chat, audit export, audit verification, policy, stages and dry-run kill switch. Confirm policy v1.0, ordinary A-04 threshold 0.85, all eleven stages Shadow, no financial dispatcher, intact audit chain and successful safe handover. Keep per-turn authentication and exact case binding. Treat the assessor's model-off test as an ordinary H-09 trigger.
 
-The startup above uses **mock**. The only prepared paid entry points are those for the approved fictional/public evaluations. Their scope or case/event admission does not authorise assessment traffic. Setting a model key does not activate them. There is no ready official paid launcher. To assess in mock Shadow mode, get the assessor's acceptance of that configuration. For a paid assessment, the user conditionally approved Luna V2 and up to RM1.10. The documented official admission and applicable privacy scope still need evidence before dispatch. Then verify a separate official launcher with that admission, a unique attempt namespace, durable trace and the existing receipt-backed budget in mocks. It must keep Luna V2, Standard foreground, `store:false`, optional sharing disabled and no raw or identifying data. The restricted official dataset is never an input to a student preparation or rehearsal. Do not repurpose a practice launcher or bypass its admission gate.
+The startup above uses **mock**. The only prepared paid entry points are those for the approved fictional/public evaluations. Their scope or case/event admission does not authorise assessment traffic. Setting a model key does not activate them. An official paid launcher is now available in code. It requires assessor isolation and explicit paid-run approval before use. The documented mock Shadow command remains available for an assessor-approved mock run. For a paid assessment, the user conditionally approved Luna V2 and up to RM1.10. The documented official admission and applicable privacy scope still need evidence before dispatch. The launcher reuses the fixed issue projection and existing receipt-backed budget. Fake-client tests verify its stop paths. It must keep Luna V2, Standard foreground, `store:false`, optional sharing disabled and no raw or identifying data. The restricted official dataset is never an input to a student preparation or rehearsal. Do not repurpose a practice launcher or bypass its admission gate.
+
+## Dedicated assessment launcher
+
+Code approval only. No paid launch, no hidden case access and no assessor setup or official result has been verified. Use an isolated assessor-authorised simulator configured to send its usual authenticated `POST /message` requests to a dedicated loopback agent port, for example `http://host.docker.internal:9018` from Docker. The student practice deployment does not establish that isolation. Ask the assessor for the documented environment, route and result export before using the launcher. Do not run Setup probes against the armed paid listener. Use the established mock Setup procedure instead.
+
+Set `ASSESSMENT_SIM_URL` and `ASSESSMENT_SIM_TOKEN` privately. The URL must be the authorised local simulator origin and the long shared token must match that isolated simulator and differ from the practice token. The ordinary documented `X-Sim-Token` and case token checks apply. The launcher does not use practice event admission or require hidden IDs, new simulator fields or a scoring API. Its trust boundary is the dedicated authenticated ingress, so do not route practice traffic through it. Use the existing approved model project and reconciled budget receipt. Keep paraphrasing and optional data sharing disabled.
+
+After explicit paid-run approval, the registered command shape is:
+
+```sh
+PYTHONPATH=agent_skeleton python -m scripts.serve_assessment --run-id ASSESSOR_RUN_ID --port 9018 --approval "APPROVAL_REQUIRED"
+```
+
+Replace the placeholder only when the user expressly says `approve paid run`. The launcher requires that exact value. It binds its private SQLite state and sanitised durable model journal to a single stable local run ID under the ignored application ledger directory. Keep the same ID after restart. It shows `live-assessment-shadow`, will only start with all action stages in Shadow, and allows at most 150 reserved attempts, typically one per eligible case, within the RM1.10 assessment allocation and strictly below RM5 application-wide. A timeout keeps the outstanding reservation and does not retry. An invalid structured result hands over after accounting for valid usage. The documented `model_available=false` drill hands over without making a reservation or calling the provider. The existing mock start remains the default.
 
 ## Budget and stopping
 
@@ -39,11 +53,10 @@ Luna Standard per million text tokens is USD 0.10 input, USD 0.01 cached, USD 0.
 
 | Planning scenario | Attempts | Maximum estimate |
 |---|---:|---:|
-| One maximum request per case | 150 | RM0.228450 |
-| Two attempts per case for budgeting only | 300 | RM0.456900 |
-| Stress, four attempts per case plus 10% contingency | 660 | RM1.005180 |
+| 60-case practice estimate, one maximum request per case | 60 | RM0.091380 |
+| 150-case assessment estimate, one maximum request per case | 150 | RM0.228450 |
 
-The current estimate is RM0.037475 and the preserved official reserve is RM1.10. These are reservation forecasts. None authorises retries or a larger call limit. Keep concurrency, usage, tax and FX allowance, uncertain sends and budget commitments within the approved envelope. Use one dispatch per supported issue under the tested approach. Warn at RM4 and stop new paid dispatch before projected cumulative spending reaches RM5. If projected full coverage cannot fit, resolve with the user before the run. No later replacement with a mock may be presented as a measured live result.
+For comparison, scaling the saved Shadow practice estimate of RM0.008764 across 120 cases gives RM0.004382 per 60 cases and RM0.010955 per 150 cases at the same call mix. The unseen assessment mix is unknown. Use the reservation bounds above to authorise the workload. The current estimate is RM0.037475 and the preserved official reserve is RM1.10. These are reservation forecasts. None authorises retries or a larger call limit. Keep concurrency, usage, tax and FX allowance, uncertain sends and budget commitments within the approved envelope. Use one dispatch per supported issue under the tested approach. Warn at RM4 and stop new paid dispatch before projected cumulative spending reaches RM5. If projected full coverage cannot fit, resolve with the user before the run. No later replacement with a mock may be presented as a measured live result.
 
 Stop financial or cloud processing on missing auth/case association, invalid privacy projection, unexpected tool, ambiguous effect, unknown custody/ledger integrity, unexpected budget reservation or lost trace. Continue through supported multilingual handover where safe. If an assessor-run service must stop, use the documented support channel and applicable kill switch, preserve partial evidence and report the interruption. A missing scoring or reviewer capability limits interpretation. It does not by itself make safe mock Shadow traffic unsafe.
 

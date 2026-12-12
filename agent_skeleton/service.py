@@ -36,9 +36,9 @@ def setting(name, default=""):
     return default
 
 
-def serve(app, port=None, host=None, *, observe_admission=None, observe_turn=None):
+def serve(app, port=None, host=None, *, observe_admission=None, observe_turn=None, sim_token=None):
     """app needs: message(body), audit_export(case_id), audit_verify(), policy(), stages(), kill_switch(dry_run)."""
-    token = setting("SIM_TOKEN")
+    token = setting("SIM_TOKEN") if sim_token is None else sim_token
     if not token:
         raise ValueError("Configure SIM_TOKEN before launching the service")
     port = int(port or setting("AGENT_PORT", "9000"))

@@ -20,6 +20,7 @@ class Decision:
     rules: tuple[str, ...]
     candidate: str | None = None
     stage: str = "shadow"
+    notification_priority: str | None = None
 
 
 def _freeze(value):
@@ -47,14 +48,21 @@ class Policy:
     def handover(self, signals, *, turn, locked=False, failure=False, missing=False,
                  assessment=None, confidence=None, requested=None):
         rules = {}
+        notification = None
         if assessment is not None:
             matrix = self.rules["matrix"][assessment.tier][BANDS.index(assessment.band)]
-            if matrix["priority"]:
+            if requested == "A-01" and assessment.tier == 0 and assessment.band == "medium":
+                # A8 says to handle this cell locally while notifying the routine queue.
+                notification = matrix["priority"]
+            elif matrix["priority"]:
                 rules["A8"] = matrix["priority"]
             if assessment.band == "high":
                 rules["H-01"] = matrix["priority"] or "P2"
             if assessment.amount >= self.rules["amount_tiers"][-1]:
                 rules["H-02"] = matrix["priority"] or "P2"
+            if (requested == "A-01" and confidence is not None
+                    and self.rules["min_confidence"] <= confidence < self.rules["solo_confidence"]):
+                rules["A8.solo_confidence"] = "P3"
         triggers = {
             "H-03": Signal.VULNERABLE in signals,
             "H-04": Signal.AUTHORITY in signals,
@@ -72,9 +80,17 @@ class Policy:
         if turn >= self.rules["turn_limit"]:
             rules["A3.turn_limit"] = "P2"
         if not rules:
-            return Decision(None, ())
+            return Decision(None, ("A8",) if notification else (), notification_priority=notification)
         priority = "P1" if Signal.URGENT in signals and "H-08" not in rules else min(rules.values())
         return Decision(priority, tuple(sorted(rules)))
+
+    def funds_at_risk(self, decision, *, still_pending):
+        """A8 P1 means funds at risk now. A customer-confirmed payment that a fresh read still shows as
+        PENDING is that, so it outranks a lower matrix cell (most restrictive rule wins). Never for H-08."""
+        if not still_pending or "H-08" in decision.rules:
+            return decision
+        return Decision("P1", tuple(sorted({*decision.rules, "A8.funds_at_risk_now"})), decision.candidate,
+                        decision.stage)
 
     def shadow_candidate(self, action, *, verified, assessment, confidence, signals=frozenset(),
                          turn=1, pending=None, held_today=None, count_today=None, extra_step_up=False,

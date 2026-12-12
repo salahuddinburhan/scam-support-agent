@@ -27,6 +27,77 @@ Record the active agent when work begins or changes hands. Cite the user's expli
 
 ## Latest checkpoint
 
+### 13 December 2026 · Codex · Local practice demo recording
+
+User approved Playwright and FFmpeg for recording only and authorised local mock practice. The scratch mock agent passed all six Setup checks. Captured the daytime A-04 proposal, simulated reviewer approval and verified HELD status, H-08 refusal and handover, verified read-tool HTTP 503 with H-09 handover, Malay replay, protected-case audit and chain check, all eleven Shadow stages, and policy v1.0. Cross-checked the saved 14/33 and 16/35 HELD counts, with 23 outcomes from handover reviewers only and four of six night proposals settled before approval.
+
+Rendered 18 real screen captures with 12 blur regions. Reviewed one final frame per shot. ffprobe confirmed 162 seconds, silent H.264 at 1280×896, 1,516,393 bytes. Original Setup URL and reviewer and clock modes restored. The restored URL points to port 9019 and the original target was unreachable (0/6) after restore. Test agent stopped. No core changes, paid calls, official assessment, staging or publishing. [Recording procedure](../docs/submission/DEMO.md) · [Automation](../make_demo.command)
+
+### 13 December 2026 · Codex · Dashboard navigation cleanup
+
+User requested removing unfinished destinations from the sidebar. Only Overview and Evaluation & Analytics remain as dashboard pages. Old placeholder links return to Overview. Chrome desktop and mobile checks, both existing Node frontend checks and whitespace checks passed. No further frontend phase was started. [Dashboard plan](16_FRAUD_OPERATIONS_DASHBOARD.md#13-december-2026--navigation-cleanup)
+
+### 12 December 2026 · Codex · F2 Overview and analytics ready for user review
+
+User accepted F1 and approved the F2 Overview and Evaluation & Analytics scope. Implemented all six analytics tabs, accessible tables and chart alternatives, explicit evidence sources, cohort boundaries and an allowlisted aggregate manifest. The existing local status projection reports connectivity, policy, stages and a local chain result. Model mode remains unavailable. The six other pages remain placeholders.
+
+The manifest reproduced from saved artefacts. Both Node frontend checks, two existing submission regressions, companion compilation and Chrome desktop/mobile smoke passed. The browser checks covered keyboard tabs, charts, test-mock status transitions, prohibited routes, aggregate-only browser exposure and the unavailable load baselines at 10, 50 and 100. No original evidence or frozen agent, V2, policy or assessment files changed in F2. No new evaluation or paid call. Recorded estimated spend RM0.037475 and official reserve RM1.10. [F2 verification](16_FRAUD_OPERATIONS_DASHBOARD.md#f2-verification-and-user-review)
+
+### 12 December 2026 · Codex · Frontend F1 ready for user review
+
+User approved F1 and the dependency-free HTML/CSS/JavaScript stack. The companion serves the new dashboard at `/dashboard/` and retains the original Explorer at `/`. F1 implements the shell, all eight navigation entries, Overview, provenance labels, and responsive loading, empty and error states. Seven pages are explicitly placeholders. Overview separates saved A4/A8 results, the CR-001 fixture and live agent status from the existing projection. Current model mode is unavailable through that projection.
+
+Passed Chrome smoke at desktop and mobile sizes, actual disposable mock status and disconnect/reconnect transitions, legacy route, Host rejection, asset CSP and no-store, and rejection of audit-export, unknown asset and mutation paths. Both Node frontend checks, two Python submission tests, companion compilation and whitespace checks passed. Screenshots saved outside the repository. No dependency, model, financial, assessment, policy or evidence changes. Cumulative application spending remains RM0.037475. F2 awaits user approval. [Plan and exact startup](16_FRAUD_OPERATIONS_DASHBOARD.md#f1-verification-and-user-review)
+
+### 12 December 2026 · Codex · Fraud Operations Dashboard plan awaiting approval
+
+User authorised planning only. Reviewed the original brief, URS, rubric, simulator contract, existing Explorer, Python companion and available evidence. Proposed a dependency-free read-only dashboard with separate live status, historical evaluation and fixture views. The only live browser contract in the minimum scope is the existing companion status projection. Implementation, dependencies and dashboard tests remain pending. No application, policy, prompt, assessment configuration or evaluation changes. No simulator run or API expenditure. [Plan](16_FRAUD_OPERATIONS_DASHBOARD.md)
+
+### 12 December 2026 · Codex · CR-001 public mock comparison
+
+User approved both public practice sets under temporary A-04 solo-confidence checks at 0.85 and 0.80. Four fresh mock Shadow runs finished 60/60 each. Setup passed 6/6 and local audit passed in each arm, with zero reported agent errors. Each run logged 18 A-04 checks at confidence 0.85. Both thresholds passed them all. The check was diagnostic and left active v1.0, Shadow routing, and reviewer authority unchanged.
+
+At both cutoffs Practice 1 recorded 56 handovers (13 P1, 43 P2, 0 P3), 32 at night, peak 14 unanswered and 7 A-04 approvals (4 successful simulated effects, 3 failed). Practice 2 recorded 56 handovers (17 P1, 39 P2, 0 P3), 29 at night, peak 11 and 4 approvals (3 successful effects, 1 failed). No rejected proposals or unanswered tickets at finish in any arm. The A9 human-handled component models RM672 per set at either cutoff. Genuine victims protected in time, wrongful holds, and the total A9 outcome cost are unavailable without authoritative outcomes.
+
+159 regression tests passed and the runner compiled. No paid use or official assessment. Cumulative estimate RM0.037475, official reserve RM1.10, warning RM4 and strict RM5 ceiling preserved. Developer recommendation is to reject activating 0.80 on the available evidence. CR-001 remains open for outcome evidence and named authority. [Comparison and aggregates](../evaluation/cr001/README.md#public-mock-shadow-comparison) · [Measured time worksheet](../docs/submission/TIME_SAVED.md)
+
+### 12 December 2026 · Codex · Dedicated assessment launcher, code only
+
+User authorised code changes and required the exact `approve paid run` authorisation before any paid call. Added a loopback Luna V2 launcher using the standard authenticated message contract and the assessor's isolated simulator token. It retains the fixed privacy projection, `store:false`, all Shadow stages and the shared receipt-backed budget. Maximum 150 attempts and RM1.10 scoped allocation, with the strict RM5 application ceiling. Restarts retain a stable run ID, persisted state and the local dispatch trace. Practice and ordinary mock startup retain their existing configuration.
+
+159 local tests and compilation passed, including seven launcher tests covering cumulative and scope budget stops, timeout, invalid output, model-off, run binding and practice token rejection. Existing V2 hashes and the ledger receipt matched. No simulator run, assessor access, paid call, ledger mutation or Git staging. Estimated cumulative spend remains RM0.037475 with zero outstanding. Worst-case one-attempt-per-case bounds are RM0.091380 (60) and RM0.228450 (150). Official access and paid-run approval remain unavailable. [Launcher and estimates](../docs/submission/ASSESSMENT.md#dedicated-assessment-launcher)
+
+
+### 12 December 2026 · Codex · A4/A8 handover and Shadow practice
+
+User authorised this mock-only phase and confirmed staff handover for A-03 where an actual dispute ticket is requested. A-01 general guidance and eligible information can finish normally. T0/medium can issue a P3 queue notification without a terminal handover, with mandatory A4 and failures taking precedence. The prior P1 pending-payment rule remains. Policy v1.0, V2 and Shadow stages preserved.
+
+Both public sets completed 60/60 with 56 handovers each versus 60 in each old public set. Practice 1 P1/P2/P3 = 13/43/0 and 7 proposals approved, zero rejected. Practice 2 = 17/39/0 and 4 approved, zero rejected. Same-case exact-target and same-minute public action join found four and three successful holds, with three and one failed after approval. No direct agent account writes. Both audits passed. The latest totals match the intervening mock A-04 checkpoint. No public claim of correctness or customer protection. 152 local tests passed, including five Annex A checks. No additional inference spend, cumulative RM0.037475. [Scope, worked examples and practice evidence](../evaluation/handover-a8/README.md)
+
+
+### 13 December 2026 · Claude Code · Dashboard redesign (settlement race)
+
+**Scope (user approved):** The user picked draft A of three redesign drafts (`frontend/drafts/`). The Overview now opens with each A-04 proposal's decision time against the 5-minute P1 window, by shift. It also shows payments at risk per set, the funnel from confirmed report to hold, saved evidence facts and the unmeasured gaps. Live agent status moved to the top bar. The Evaluation page keeps its content, restyled. No new dependencies; system fonts only, so the companion CSP is unchanged.
+
+| Area | Evidence |
+| --- | --- |
+| Code | `frontend/index.html`, `assets/dashboard.css`, `src/app.js` rewritten. `src/data.js` adds `checkShifts` (optional; an older manifest shows the panels as unavailable). The unused `renderOverview` was removed from `src/analytics.js`. |
+| Evidence | `frontend/evidence/overview.json` gains a `shifts` block from the [practice summary](../evaluation/proposal-a04/practice-summary.json), which gains numeric funnel fields (38, 11, 19, 8) matching its existing text. `scripts/check_fraud_dashboard.mjs` verifies the block against the summary and rejects malformed shift data. |
+| Checks | `node scripts/check_fraud_dashboard.mjs` and `node scripts/check_submission_frontend.cjs` passed. 159 unit tests passed. Desktop and phone widths were checked by screenshot against the running companion. |
+| Open | Per-proposal hold outcomes are not recorded, so the race shows outcomes per shift only. |
+
+### 12 December 2026 · Claude Code · Customer-confirmed linkage and A-04 proposal
+
+**Scope (user approved):** Replace the gated Snapshot handover with customer-confirmed incident linkage and an A-04 `propose_action` in Shadow. Implementation and local practice runs used the mock model only. Recorded spend stays RM0. See the [decision log](11_DECISION_LOG.md) rows dated 2026-12-12.
+
+| Area | Evidence |
+| --- | --- |
+| Code | `investigation.py` (`simulator_account`, `match_reported`), `conversation.py` (scam intent for instructed transfers, `reported_details`, `confirmation`), `state.py` (linkage fields, `proposals` duplicate guard), `gateway.py` (`get_payee_risk` for the candidate payee only; `propose_action` only for an authorised A-04 on the confirmed payment; all direct writes still refused), `replies.py` (confirmation, clarification and proposal wording in EN, MS, Manglish and ZH), `agent.py` (linkage flow; `__main__` uses `simulator_account`). |
+| Tests | `PYTHONPATH=agent_skeleton .venv/bin/python -m unittest discover -s tests` ran 145 tests (123 existing, 22 new in `tests/test_proposal.py`), all passed. `.venv/bin/python -m compileall -q agent_skeleton tests` passed. The new tests cover match, no match, several matches, narrowing by clarification, declined and unclear confirmation, a payment that settled, payee-risk, re-read and proposal failures (H-09, no resend), interrupted-turn recovery, policy-ineligible cases, a missing field failing closed, gateway refusals, and EN/MS text parsing. |
+| Practice | Setup's registered agent address is port 9018. `victim_pending` medium RM450: C01148 (EN) and C01149 (MS) each produced one A-04 proposal (`R-C01148-1`, `R-C01149-1`) at P3, T1, medium, score 5. Reviewers approved both, but after settlement, so both holds failed and the payments were COMPLETED. Victims were not protected. [Results](../evaluation/proposal-a04/results.json) |
+| P1 rule | `Policy.funds_at_risk` gives P1 to an A-04 proposal when the confirmed payment is still PENDING on the re-read (not for H-08). 147 tests passed (new: P1 pending, settled, attacker, and unit cases). Re-run: C01150 (EN) and C01151 (MS) proposed at P1, approved at minutes 14 and 14, ended HELD. practice1/practice2 (mock, 0 errors): victims protected 14/33 and 16/35 (7 with an agent proposal), wrongful-hold proxy 0, P1 handovers day/night 4/9 and 8/9. Night proposals were decided in 12–24 min, so 4 of 6 payments settled first. Labels were empty, so wrongful holds cannot be judged beyond the proxy. [Summary](../evaluation/proposal-a04/practice-summary.json) |
+| Open | Night P1 proposals miss the 5-minute target (A8 emergency hold, G4/O9, undecided). High-band and T2 confirmed cases get no A-04 proposal under `shadow_candidate`. The emergency hold (G4/O9), the named approver and the A-04 approval lifetime remain unchanged. A full practice set with this change is `NOT TESTED`. |
+
 ### 12 December 2026 · Codex · Final student-materials recheck
 
 User accepted preflight and confirmed no additional assessor instructions are available. Original brief §§3–6 and 9, URS §§7–8 and Annex B, public interface §§2/5/6, supplied start files, Docker Compose and runner were rechecked. The current Compose selects practice mode. The public runner documents practice launch and student JSON result saving, while its test selector is conditional on the official test environment. No student-facing method to provision/select the authorised assessed environment, launch there or receive its official score was found. Record **awaiting assessor-provided access or instructions**, an external dependency rather than an application defect. [Source-by-source recheck](../docs/submission/ASSESSMENT.md#student-materials-recheck)

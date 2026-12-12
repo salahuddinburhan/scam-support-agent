@@ -44,6 +44,20 @@ class CaseState:
     unusable_replies: int = 0
     closed: bool = False
     facts: list = field(default_factory=list)
+    # Incident linkage. Payee words are case-scoped digests, never the customer's words.
+    reported_amount: str | None = None
+    reported_day: str | None = None
+    reported_payee: list = field(default_factory=list)
+    impersonation: bool = False
+    pressure: bool = False
+    match_clarified: bool = False
+    candidate_txn: str | None = None
+    candidate_payee: str | None = None
+    candidate_amount: str | None = None
+    candidate_at: str | None = None
+    confirm_repeats: int = 0
+    # Set only within one turn, after the policy engine returns A-04 and just before the proposal.
+    proposal_authorised: bool = False
 
 
 class StateStore:
@@ -64,6 +78,9 @@ class StateStore:
             db.execute("CREATE INDEX IF NOT EXISTS case_token_lookup ON cases(token_digest)")
             db.execute("""CREATE TABLE IF NOT EXISTS handover_delivery (
                 id TEXT PRIMARY KEY REFERENCES cases(id), status TEXT NOT NULL, ticket TEXT
+            )""")
+            db.execute("""CREATE TABLE IF NOT EXISTS proposals (
+                key TEXT PRIMARY KEY, id TEXT NOT NULL REFERENCES cases(id), status TEXT NOT NULL, reference TEXT
             )""")
 
     @contextmanager
@@ -151,6 +168,22 @@ class StateStore:
     def set_delivery(self, case_id, status, ticket=None):
         with self._write() as db:
             db.execute("INSERT OR REPLACE INTO handover_delivery VALUES (?, ?, ?)", (case_id, status, ticket))
+
+    def claim_proposal(self, case_id, key):
+        """Record a proposal before it is sent. False means it was already claimed: do not send again."""
+        with self._write() as db:
+            return db.execute("INSERT OR IGNORE INTO proposals VALUES (?, ?, 'requested', NULL)",
+                              (key, case_id)).rowcount == 1
+
+    def set_proposal(self, key, status, reference=None):
+        with self._write() as db:
+            db.execute("UPDATE proposals SET status = ?, reference = ? WHERE key = ?", (status, reference, key))
+
+    def proposal(self, key):
+        """requested (outcome unknown), submitted, confirmed (with a reference), failed or unconfirmed."""
+        with closing(sqlite3.connect(self.path, timeout=2)) as db:
+            row = db.execute("SELECT status, reference FROM proposals WHERE key = ?", (key,)).fetchone()
+        return row
 
     def delivery(self, case_id):
         """unconfirmed, confirmed (with a ticket ID) or failed. No row means nothing confirmed."""

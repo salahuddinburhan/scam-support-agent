@@ -45,4 +45,6 @@ Evidence must support improved timely protection or reduced workload without vio
 
 ## Final completion checkpoint
 
-The approved offline and mock-only comparison ran on 34 paired controls. The baseline accepted two and the candidate seven. Five confidence-only review routes became eligible in fixtures. Mandatory handover stayed at six, and there were no remote operations. The developer recommends retaining 0.85 pending outcome evidence. The original practice A/B and role decision remain pending. [Executed offline report](../evaluation/cr001/README.md)
+The approved offline and mock-only comparison ran on 34 paired controls. The baseline accepted two and the candidate seven. Five confidence-only review routes became eligible in fixtures. Mandatory handover stayed at six, and there were no remote operations. The developer recommends retaining 0.85 pending outcome evidence. The named role decision remains pending. [Executed offline report](../evaluation/cr001/README.md)
+
+The 12 December 2026 public mock Shadow comparison completed both practice sets at both temporary A-04 cutoffs. All sampled A-04 scores were 0.85. Neither cutoff changed observed workload or simulator effects, and autonomous policy outcomes and full A9 cost remain unverified. The developer recommends rejecting activation of 0.80 on the available evidence. [Public mock results](../evaluation/cr001/README.md#public-mock-shadow-comparison)

@@ -1,46 +1,24 @@
 # Time-saved worksheet
 
-Source requirement is [assignment brief §8](../../ASSIGNMENT_README.md#8-time-saved), URS Annex A9 and rubric A. The customer interval starts at the initial contact and ends at protection or closure. The labour interval sums staff active work across all roles. The current Shadow evidence has no comparable measured human closure or active minutes, so a measured before/after saving is unavailable.
+This worksheet covers the [assignment brief §8](../../ASSIGNMENT_README.md#8-time-saved), URS Annex A9 and rubric A. The four public mock Shadow arms completed 60 cases each. After values are measured median minutes with sample count in parentheses. A sample is a case, turn, ticket or proposal depending on the row.
 
-## Observed and source inputs
+| Step | Before, manual minutes | After Practice 1 0.85 | After Practice 1 0.80 | After Practice 2 0.85 | After Practice 2 0.80 | Interval |
+|---|---|---:|---:|---:|---:|---|
+| First agent response | Unavailable | 0.000034 (60) | 0.000035 (60) | 0.000035 (60) | 0.000036 (60) | Wall-clock HTTP request handling at the agent |
+| Clarification to next customer message | Unavailable | 1 (85) | 1 (85) | 1 (81) | 1 (81) | Simulator conversation clock |
+| Verification challenge to first check result | Unavailable | 1 (34) | 1 (34) | 1 (30) | 1 (30) | Simulator clock, includes failed first checks |
+| Masked investigation reads | Unavailable | 0.000251 (68) | 0.000249 (68) | 0.000246 (58) | 0.000249 (58) | Wall-clock sum of tool-call spans for turns with at least five returned reads |
+| Chat start to handover | Unavailable | 3 (56) | 3 (56) | 2 (56) | 2 (56) | Simulator clock, from case start to handover end reason |
+| Daytime ticket to reviewer answer | Unavailable | 11 (24) | 11 (24) | 11 (27) | 11 (27) | Simulator clock, all answered priorities |
+| Night ticket to reviewer answer | Unavailable | 49 (32) | 49 (32) | 44 (29) | 44 (29) | Simulator clock, all answered priorities |
+| A-04 proposal to reviewer decision | Unavailable | 12 (7) | 12 (7) | 3 (4) | 3 (4) | Simulator clock, from proposal creation to decision |
+| Chat start to simulator resolution | Unavailable | 4 (4) | 4 (4) | 4 (4) | 4 (4) | Simulator clock, resolved cases only |
+| Customer contact to genuine protection or closure | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Authoritative customer outcomes unavailable for the whole cohort |
+| Staff active minutes by step and total | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Reviewer timestamps measure elapsed waiting and provide no active staff time |
+| Measured minutes saved per step or per case | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Requires comparable manual and assisted observations on the same clock |
 
-| Measurement | Before | After / reference | Unit and interpretation |
-|---|---:|---:|---|
-| Agent first reply, median | — | 8.05 / 3.62 | Real ms, Practice 1 / 2. Time to a reply at the agent HTTP boundary |
-| Agent first reply within 5 s | — | 60/60 / 60/60 | Per set, concurrency one |
-| Completed masked investigation HTTP turn, median | — | 42.17 / 50.62 | Real ms, Practice 1 / 2. Includes that HTTP turn only, no incident closure |
-| First human response, daytime | 25 | 11.5 (6-case and 16-case P2 cohorts) | A9 illustrative baseline vs measured simulated minutes from opened ticket to reviewer answer |
-| First human response, night | 180 | 89.5 (6 cases) / 229.0 (16 cases) | A9 illustrative baseline vs measured simulated minutes, distinct P2 loads |
-| Reviewer workload, public practice | — | 60 / 60 answered, peak 14 / 15 unanswered | Practice 1 / 2. Ticket volumes, queue depth and scenario staffing are distinct from time actively spent |
-| Public P2 reviewer response | — | 38.5 / 33.0 | Median simulated minutes, shifts pooled. Metrics from distinct public sets |
-| Per-case absolute time to real protection or resolution | Unavailable | Unavailable | Endpoints and comparable clocks absent, no protective effects in Shadow |
+Annex A9 gives illustrative first-human-response times of 25 minutes in the day and 180 minutes at night. Those are scenario assumptions. Current reviewer waits begin at ticket creation and use simulated minutes. No corresponding manual observations were collected. The fast wall-clock measurements come from the local mock and cannot be converted to staff time or added to simulated minutes.
 
-Source observations and methodology. [Public timing and workload](../../evaluation/phase4b4/README.md#timing-and-simulated-reviewer-workload) · [6-case day/night workload](../../implementation_plan/12_PHASE3_CLOSURE_SPRINT.md#day-and-night-reviewer-baseline) · [16-case comparison](../../evaluation/phase4a/README.md#reviewer-workload)
+If paired manual observations become available, calculate step saving as manual minutes minus assisted minutes using the same endpoints. Measure staff active time separately from elapsed customer time and keep failed and unresolved cases in the denominator where applicable.
 
-For a sensitivity comparison of **waiting only**, subtract the simulation ticket median from the illustrative A9 response baseline. The result is +13.5 minutes day, +90.5 at the low night load, and −49.0 at the higher night load. A positive number indicates a shorter modelled wait. Baseline starts at initial human response measurement and the after values start at ticket open, so the comparison is indicative. None is a measured saving or staff labour reduction. Keep waiting, real request seconds and human labour in separate columns.
-
-## Per-case active labour sensitivity
-
-These are editable planning assumptions in minutes, with no manual time study to validate them. Staff active time includes review and approval if a role is involved.
-
-| Step | Illustrative before | Faster review | Central review | Extra rework |
-|---|---:|---:|---:|---:|
-| Human intake and clarify | 2 | 0.5 | 1 | 2 |
-| Human verification effort | 2 | 0.5 | 1 | 1.5 |
-| Human investigation | 3 | 1 | 2 | 3 |
-| Human decision/review, approval and closure | 2 | 2 | 3 | 3.5 |
-| **Staff active total** | **9** | **4** | **7** | **10** |
-| **Illustrative minutes saved per case** | — | **5** | **2** | **−1** |
-| **Illustrative percent reduction** | — | **55.6%** | **22.2%** | **−11.1%** |
-
-Formulas
-
-- Staff active minutes = sum of active phase durations, or the sum over roles if multiple staff participate. Elapsed minutes are computed independently from event timestamps.
-- Minutes saved = comparable baseline labour minutes − after labour minutes. Percentage = minutes saved ÷ baseline labour minutes × 100, when baseline exceeds zero.
-- Estimated total labour hours saved = eligible cases × mean paired minutes saved ÷ 60. Preserve the denominator and confidence/uncertainty. Do not multiply these assumptions by the observed Shadow ticket count as if validated.
-- Customer time = timestamp of first qualifying protective effect or true closure − first contact on the same clock. Record queue, clarification, verification, investigation and approval timing separately if available. If steps overlap, use the event interval for elapsed time instead of summing individual durations.
-- Human workload = tickets by shift/priority, issues per staff or per active hour when staffing/service records exist, response target attainment, peak unanswered depth and unresolved count. Cases handed over and answered are not necessarily closed.
-
-## Capture sheet for a comparable manual evaluation
-
-For each consented and permitted case pair retain an anonymised case key, intent, language, priority, shift, load, first contact, verification completion, completed incident evidence, ticket opening, reviewer start/stop, decision, follow-up, protective effect or closure, and source/clock. Enter each staff phase's active minutes and mark unavailable fields blank. Pair or stratify like-for-like cases, include retries and approvals, and keep failures/abandonment in the denominator where relevant. Report median, spread, matching exclusions, sum and percentage only after both end points are obtained. Current measured labour and end-to-end customer savings remain **unavailable**.
+[CR-001 run methodology and aggregate evidence](../../evaluation/cr001/README.md#public-mock-shadow-comparison) · [Earlier Shadow timing evidence](../../evaluation/phase4b4/README.md#timing-and-simulated-reviewer-workload)

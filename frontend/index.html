@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Overview | SelamatPay fraud operations</title>
+  <link rel="stylesheet" href="/dashboard/assets/dashboard.css">
+  <script type="module" src="/dashboard/src/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#overview">SelamatPay <span>fraud operations</span></a>
+    <nav class="tabs" id="navigation" aria-label="Dashboard pages"></nav>
+    <div class="agent">
+      <div id="connection" class="agent-status" role="status" aria-live="polite">Checking agent…</div>
+      <button type="button" id="refresh" class="refresh">Refresh status</button>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section id="overview" aria-labelledby="race-title">
+      <div class="hero-head">
+        <div>
+          <h1 id="race-title">Reviewer decision time</h1>
+          <p class="lede" id="race-lede">Reading the saved practice runs.</p>
+        </div>
+        <dl class="tally" id="tally"></dl>
+      </div>
+      <figure class="race" id="race" aria-labelledby="race-title"></figure>
+
+      <div class="split">
+        <section class="panel" aria-labelledby="protect-title">
+          <h2 id="protect-title">Payments at risk</h2>
+          <p class="sub" id="protect-sub">Mock model, all actions in Shadow</p>
+          <div id="protection"></div>
+        </section>
+        <section class="panel" aria-labelledby="funnel-title">
+          <h2 id="funnel-title">From confirmed report to hold</h2>
+          <p class="sub">Both practice sets combined</p>
+          <div id="funnel"></div>
+        </section>
+      </div>
+
+      <dl class="facts" id="facts" aria-label="Other saved evidence"></dl>
+
+      <section class="gaps" aria-labelledby="gaps-title">
+        <h2 id="gaps-title">Not measurable yet</h2>
+        <ul>
+          <li>True wrongful-hold and fairness rates need labelled outcomes. The practice cases carry none.</li>
+          <li>Independent audit custody, named reviewer authority and reviewer agreement are still open.</li>
+          <li>The 200-chat load test used a synthetic workload without simulator tools. Official assessment results are not available.</li>
+        </ul>
+      </section>
+    </section>
+
+    <section id="evaluation" hidden aria-labelledby="evaluation-title">
+      <div class="page-heading">
+        <h1 id="evaluation-title">Evaluation</h1>
+        <p class="lede">Saved evaluation results, measured outcomes and local fixtures.</p>
+      </div>
+      <div id="evaluation-content"></div>
+    </section>
+  </main>
+  <noscript><div class="noscript">This dashboard needs JavaScript. <a href="/">Open the Evaluation Explorer</a>.</div></noscript>
+</body>
+</html>
