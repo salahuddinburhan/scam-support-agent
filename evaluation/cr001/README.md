@@ -23,7 +23,7 @@ From the repository root:
 PYTHONPATH=agent_skeleton python scripts/compare_cr001.py
 ```
 
-[Per-case results and source labels](results.json) · [Controlled experiment plan and remaining evidence](../../implementation_plan/08_CR001_EXPERIMENT.md)
+[Per-case results and source labels](results.json) · Controlled experiment plan and remaining evidence
 
 ## Frozen public practice comparison
 

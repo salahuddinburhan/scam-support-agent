@@ -16,7 +16,7 @@ LOAD = "evaluation/phase4a/remediation"
 PUBLIC = "evaluation/phase4b4"
 PILOT = "evaluation/phase4b1/pilot.jsonl"
 V2 = "evaluation/phase4b2/metrics.json"
-TRACKER = "implementation_plan/10_PROGRESS_TRACKER.md"
+TRACKER = "docs/submission/SPENDING.md"
 ASSESSMENT = "docs/submission/ASSESSMENT.md"
 
 

@@ -37,4 +37,4 @@ The five-second comparison is for the isolated model HTTP request, including tra
 
 At the observed mean of about 237 input and 34 output tokens, the earlier nominal 1,092 remaining attempts mechanically extrapolate to about **RM0.228**. That includes representative evaluation, both practices, a paired CR-001 comparison and the official assessment at the previously planned two calls per case. These longer, tool-backed paths were not run and may consume materially more tokens. Retain the earlier conservative stress estimates and RM1.10 assessed-run reserve until representative coverage provides a better basis. No later evaluation, financial operation, policy update or promotion is authorised by this result.
 
-See the [application budget decision and checkpoint](../../implementation_plan/14_PHASE4B_PREFLIGHT.md#application-only-budget-and-live-pilot).
+See the application budget decision and checkpoint.

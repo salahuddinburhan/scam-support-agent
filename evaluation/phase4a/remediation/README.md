@@ -2,7 +2,7 @@
 
 10 December 2026 • Local macOS arm64 • Mock-only Shadow • Policy v1.0 • OpenAI spend RM0
 
-The before/after profiles ran on loopback using the production HTTP route, isolated mock state and identical two-turn workloads. The public practice probe used only verification, masked reads, handover and read-only ticket status. The [document-grounded matrix](../../../implementation_plan/13_DOCUMENT_GROUNDED_RESOLUTIONS.md) covers the unresolved policy, role and interface scope.
+The before/after profiles ran on loopback using the production HTTP route, isolated mock state and identical two-turn workloads. The public practice probe used only verification, masked reads, handover and read-only ticket status. The document-grounded matrix covers the unresolved policy, role and interface scope.
 
 ## Diagnosis and changes
 

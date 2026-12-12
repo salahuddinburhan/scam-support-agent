@@ -217,7 +217,7 @@ Errors explained:
 
 - **Audit:** every decision, tool call, refusal, proposal and handover is logged with the FR-21 fields in one global hash chain. `python agent_skeleton/verify_chain.py FULL_EXPORT.jsonl` detects edited and removed records. A sealed checkpoint also catches rehashed and truncated logs. [Audit walkthrough](docs/submission/AUDIT.md)
 - **Load and failure:** a bounded queue, timeouts and a safe fallback reply. 200 of 200 two-turn synthetic chats completed, with a p95 first reply of 346 ms. Every first reply in both practice sets came within 5 seconds. A tool or audit failure leads to no action and a handover. [Load evidence](evaluation/phase4a/remediation/README.md)
-- **AI harness:** model output is checked against a strict schema before use. Invalid or unavailable output falls back to safe local handling. There is no automatic retry. Confidence thresholds of 0.70 and 0.85 are applied in code. Every audit record carries the model and prompt versions, and token use is counted against a budget. [Policy and O1 to O11 decisions](implementation_plan/04_BUSINESS_POLICY.md) · [Requirement traceability](implementation_plan/15_REQUIREMENT_COMPLETION.md)
+- **AI harness:** model output is checked against a strict schema before use. Invalid or unavailable output falls back to safe local handling. There is no automatic retry. Confidence thresholds of 0.70 and 0.85 are applied in code. Every audit record carries the model and prompt versions, and token use is counted against a budget. [Policy and O1 to O11 decisions](docs/POLICY.md)
 
 ## Assumptions, risks and limits
 

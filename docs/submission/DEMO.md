@@ -20,17 +20,15 @@ In the saved mock Public Practice 1 and Practice 2 runs, **14/33** and **16/35**
 
 ## Record locally
 
-From the project root on macOS, start the supplied practice simulator at port 8100, then run:
+From the project root on macOS, start the supplied practice simulator at port 8100.
 
-```sh
-./make_demo.command "/path/to/output"
-```
+The one-command launcher is not in this repository. See [the recorder notes](../../scripts/demo_recording/README.md) for what it needs.
 
 The recording needs installed Google Chrome, Node/npm and Capstone’s existing Python environment. Playwright and FFmpeg are used only by the recorder. Use an idle practice session with automatic case generation stopped. The script temporarily uses a scratch agent URL, manual practice clock mode and the permitted Staff Console reviewer control. It restores the original URL, clock mode and reviewer mode. New practice cases and elapsed simulated time remain in the simulator.
 
 The output is a silent H.264 MP4 with English burned-in subtitles. FFmpeg irreversibly obscures visible verification material in the captured regions. The screen captures and scratch agent state stay in temporary private storage. A missing validation stops the run so it cannot silently substitute a fixture. Review the rendered frames before approving release. The standalone audit result is a local chain check. Independent custody is a separate requirement.
 
-[Recording automation README](../../scripts/demo_recording/README.md) · [Launcher](../../make_demo.command)
+[Recording automation README](../../scripts/demo_recording/README.md) · Launcher
 
 Embed the final MP4 manually only after approving publication. Follow the lecturer’s attachment link and signed-out playback instructions. No official assessment or paid inference is part of this recording.
 

@@ -1,6 +1,6 @@
 # Final submission and approval checklist
 
-Original hand-in instructions · GitHub guide · [Grading matrix](../../implementation_plan/15_REQUIREMENT_COMPLETION.md)
+Original hand-in instructions · GitHub guide · Grading matrix
 
 - [x] Project README, environment example, startup, mode boundaries and local reproduction instructions.
 - [x] Architecture diagram, module map, policy v1.0, O1–O11, evidence references and limitations.

@@ -194,13 +194,13 @@ function apiCost({cost}) {
         [['Recorded spend', Number(cost.spent)], ['Assessment reserve', Number(cost.reserve)],
             ['Other headroom before buffers', afterReserve]], rm),
     element('p', 'Headroom is arithmetic against the RM5 boundary. The approved ceiling is strict and dispatch still requires the applicable reserves, buffers and approval.', 'muted caveat'),
-    source('implementation_plan/10_PROGRESS_TRACKER.md#cumulative-api-spending', 'docs/submission/ASSESSMENT.md#budget-and-stopping'));
+    source('docs/submission/SPENDING.md#cumulative-api-spending', 'docs/submission/ASSESSMENT.md#budget-and-stopping'));
     const usage = block('Usage by evaluation phase', 'Recorded estimates and available token counts');
     usage.append(dataTable('Estimated spend and recorded usage', ['Phase', 'Input', 'Cached input', 'Output', 'Reasoning', 'Increment', 'Cumulative'],
         cost.phases.map(row => [row.label, ...['input', 'cached', 'output', 'reasoning'].map(key =>
             number(row[key]) + (row.partial && row[key] !== null ? ' known' : '')), rm(row.added), rm(row.cumulative)])),
     element('p', 'The targeted regression has token counts for two joined calls. One settled call has no retained token detail. Reasoning tokens, where available, are included in billed output.', 'muted caveat'),
-    source('implementation_plan/10_PROGRESS_TRACKER.md#cumulative-api-spending', 'evaluation/phase4b3/regression-report.md'));
+    source('docs/submission/SPENDING.md#cumulative-api-spending', 'evaluation/phase4b3/regression-report.md'));
     const phases = ['4B.1', '4B.2', '4B.3a', '4B.3b', '4B.4'];
     const chart = trend('Cumulative estimated spend', 'Application estimate (RM)', 'Evaluation phase',
         cost.phases.map((row, index) => [phases[index], Number(row.cumulative)]), 0.04, rm);
