@@ -4,7 +4,7 @@ A Python support agent that helps customers of the fictional SelamatPay e-wallet
 
 - Author: Salahuddin Burhan
 
-The lecturer's instructions are kept in the [assignment brief](ASSIGNMENT_README.md), [URS and annexes](capstone4_user_requirements.docx), [grading criteria](GRADING_CRITERIA_STUDENT.md) and [simulator contract](docs/interfaces.md).
+The agent follows the [simulator contract](docs/interfaces.md). The lecturer's brief, requirements (URS) and grading criteria are course material and are not redistributed here.
 
 ## Problem
 
@@ -90,7 +90,7 @@ flowchart LR
    docker load -i selamatpay-sim-image.tar
    docker compose up -d
    ```
-   Apple Silicon notes are in the [assignment brief](ASSIGNMENT_README.md#3-start-the-simulator). This repository does not include the image.
+   On Apple Silicon the image runs through Docker Desktop's Intel emulation, so it starts more slowly. The image is supplied with the course and is not in this repository.
 5. **Start:**
    ```sh
    python agent_skeleton/agent.py

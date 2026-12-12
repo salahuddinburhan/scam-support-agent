@@ -3,8 +3,8 @@ Explicit user approval is required to start Phase 0 and each later phase. The of
 
 ## Agent responsibilities
 
-- **Codex** is the default for scoped implementation, testing, documentation and checkpoint reports. Use [AGENTS.md](../AGENTS.md) as the primary instruction file.
-- **Claude Code** handles focused reviews, diagnosis or a bounded implementation task when the user chooses it. Use [CLAUDE.md](../CLAUDE.md) and the shared guardrails in [AGENTS.md](../AGENTS.md). Use Codex for routine work to conserve Claude Sonnet usage. Each phase can proceed with Codex alone.
+- **Codex** is the default for scoped implementation, testing, documentation and checkpoint reports. Use AGENTS.md as the primary instruction file.
+- **Claude Code** handles focused reviews, diagnosis or a bounded implementation task when the user chooses it. Use CLAUDE.md and the shared guardrails in AGENTS.md. Use Codex for routine work to conserve Claude Sonnet usage. Each phase can proceed with Codex alone.
 - **The user** authorises phase starts, decides material scope changes and resolves questions that require their input. Keep any named business-role approval required by the URS separate and record its actual evidence.
 
 ## Phase boundaries and agent handover

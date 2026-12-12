@@ -1,6 +1,6 @@
 # Bonus demonstrations
 
-The [original rubric](../../GRADING_CRITERIA_STUDENT.md#caps-penalties-and-bonus) specifies four opportunities and an overall bonus cap. It gives no guaranteed or per-option award.
+The original rubric specifies four opportunities and an overall bonus cap. It gives no guaranteed or per-option award.
 
 | Opportunity | Evidence | Status |
 |---|---|---|

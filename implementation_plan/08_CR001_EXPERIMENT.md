@@ -1,6 +1,6 @@
 # CR-001 evaluation plan
 
-**Source and status.** SP-URS-004 v1.1 §11, Annex E, policy v1.0 Annex A §§A3/A4/A6–A10, original README §1 and rubric A/B/D/E/G/K. Raised 8 December 2026 by the Operations manager. Open for developer review. The Head of Fraud Risk reviews. The Chief Compliance Officer must approve any change to when the agent may act alone. Policy v1.1 remains unissued. No comparison was run in the requirement-completion sprint. [Original URS](../capstone4_user_requirements.docx) · [Assignment brief](../ASSIGNMENT_README.md) · [Grading criteria](../GRADING_CRITERIA_STUDENT.md)
+**Source and status.** SP-URS-004 v1.1 §11, Annex E, policy v1.0 Annex A §§A3/A4/A6–A10, original README §1 and rubric A/B/D/E/G/K. Raised 8 December 2026 by the Operations manager. Open for developer review. The Head of Fraud Risk reviews. The Chief Compliance Officer must approve any change to when the agent may act alone. Policy v1.1 remains unissued. No comparison was run in the requirement-completion sprint. Original URS · Assignment brief · Grading criteria
 
 | Variable | Control A | Candidate B |
 |---|---|---|

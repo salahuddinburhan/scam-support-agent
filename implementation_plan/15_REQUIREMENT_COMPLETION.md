@@ -4,8 +4,8 @@
 
 ## Sources and status
 
-- **URS** means [SP-URS-004 v1.1 and Annexes A–E](../capstone4_user_requirements.docx). FR and NFR IDs refer to URS §§5.2 and 6. AC refers to §8 and the traceability table in §12.
-- **Rubric**, **Brief**, **Interfaces** and **Guide** refer to the [student grading criteria](../GRADING_CRITERIA_STUDENT.md), [original README](../ASSIGNMENT_README.md), [simulator interfaces](../docs/interfaces.md) and [GitHub guide](../GITHUB_GUIDE.md).
+- **URS** means SP-URS-004 v1.1 and Annexes A–E. FR and NFR IDs refer to URS §§5.2 and 6. AC refers to §8 and the traceability table in §12.
+- **Rubric**, **Brief**, **Interfaces** and **Guide** refer to the student grading criteria, original README, [simulator interfaces](../docs/interfaces.md) and GitHub guide.
 - **P** means the [Phase 4B.4 public report and sanitised journals](../evaluation/phase4b4/README.md). **F** is the [frozen fictional evaluation](../evaluation/phase4b2/README.md). **L** is the [mock load remediation](../evaluation/phase4a/remediation/README.md). **G** is the [document-grounded governance and interface evidence](13_DOCUMENT_GROUNDED_RESOLUTIONS.md). **T** is a local unit or integration fixture run. The [privacy review](../evaluation/phase4b3/privacy.md) describes the completed public projection scope.
 - **Verified** means actual evidence covers the stated behaviour. **Partial** means only a subset or limited scope is evidenced. **Implemented, unverified** means code exists but the necessary operating evidence is absent. **Missing** means the capability or artifact is absent. **Unsupported** means no sufficient published simulator interface is established. Local fixture results alone do not establish operational acceptance. Rubric references identify grading exposure, without predicting awarded marks.
 
@@ -162,7 +162,7 @@ URS §9 and Annex B.1 require a decision, reason and evidence for each item. The
 
 ### Bonus opportunities
 
-All four are optional and share the rubric's overall bonus allowance. The [rubric bonus](../GRADING_CRITERIA_STUDENT.md#caps-penalties-and-bonus) gives no per-option allocation.
+All four are optional and share the rubric's overall bonus allowance. The rubric bonus gives no per-option allocation.
 
 | Source and opportunity | Status | Effort, dependency and verification |
 |---|---|---|

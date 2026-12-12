@@ -1,6 +1,6 @@
 # Time-saved worksheet
 
-This worksheet covers the [assignment brief §8](../../ASSIGNMENT_README.md#8-time-saved), URS Annex A9 and rubric A. The four public mock Shadow arms completed 60 cases each. After values are measured median minutes with sample count in parentheses. A sample is a case, turn, ticket or proposal depending on the row.
+This worksheet covers the assignment brief §8, URS Annex A9 and rubric A. The four public mock Shadow arms completed 60 cases each. After values are measured median minutes with sample count in parentheses. A sample is a case, turn, ticket or proposal depending on the row.
 
 | Step | Before, manual minutes | After Practice 1 0.85 | After Practice 1 0.80 | After Practice 2 0.85 | After Practice 2 0.80 | Interval |
 |---|---|---:|---:|---:|---:|---|

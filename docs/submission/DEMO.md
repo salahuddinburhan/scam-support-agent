@@ -2,7 +2,7 @@
 
 The submission video shows the lecturer-provided practice screens. The current agent runs with MockModel and scratch SQLite state. Python handles verification, tool validation, risk and policy decisions. Shadow proposals go to the simulator reviewer, which applies the simulated effect after approval. The recording uses genuine screen captures assembled into a paced walkthrough with English captions.
 
-[Video requirements](../../GITHUB_GUIDE.md#6-record-and-embed-your-demo-video) · [Grading Part M](../../GRADING_CRITERIA_STUDENT.md#m-demo-and-viva-2)
+Video requirements · Grading Part M
 
 | Scene | Verified screen evidence to capture |
 |---|---|

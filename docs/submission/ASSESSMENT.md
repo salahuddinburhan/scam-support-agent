@@ -1,6 +1,6 @@
 # Official assessment preflight
 
-This is an operator procedure for review. The official assessment has not been opened or started. The original brief describes one supervised run of 150 cases over three simulated days, with a night burst and more adaptive attackers. The supplied runner labels its `test` option as available only in the test run. The published practice Setup does not establish that the official environment is active, give a student launch procedure for it, or grant scoring access. Obtain the assessor's authorised start and result-delivery instructions. Practice controls are switched off for the official run. [Original brief §§4, 6 and 9](../../ASSIGNMENT_README.md) · [Public interfaces](../interfaces.md#6-running-sets)
+This is an operator procedure for review. The official assessment has not been opened or started. The original brief describes one supervised run of 150 cases over three simulated days, with a night burst and more adaptive attackers. The supplied runner labels its `test` option as available only in the test run. The published practice Setup does not establish that the official environment is active, give a student launch procedure for it, or grant scoring access. Obtain the assessor's authorised start and result-delivery instructions. Practice controls are switched off for the official run. Original brief §§4, 6 and 9 · [Public interfaces](../interfaces.md#6-running-sets)
 
 ## Student-materials recheck
 
@@ -14,7 +14,7 @@ This is an operator procedure for review. The official assessment has not been o
 | Student-visible export | Public interfaces §6 and the supplied runner specify `results_<run>.json` by default, or a private path with `--out`. This contains the student-visible run JSON, and is separate from the assessor's scored return. No student-facing official score delivery/export instruction is supplied |
 | Agent audit export | Public interfaces §2 documents authenticated `GET /audit/export` for a complete global log and the `verify_chain.py` verifier. This evidence is independent of scored results. See the private export command in the custody procedure |
 
-Keep the current environment in practice mode. Await the assessor's authorised environment, launch and result-delivery procedure. No test route, scoring route or protected assessor option was invoked. [Assignment brief](../../ASSIGNMENT_README.md) · [Student runner](../../run_cases.py:19) · [Simulator interface](../interfaces.md) · [Student Compose setting](../../docker-compose.yml:14)
+Keep the current environment in practice mode. Await the assessor's authorised environment, launch and result-delivery procedure. No test route, scoring route or protected assessor option was invoked. Assignment brief · [Student runner](../../run_cases.py:19) · [Simulator interface](../interfaces.md) · [Student Compose setting](../../docker-compose.yml:14)
 
 ## Startup and safe mode
 

@@ -1,6 +1,6 @@
 # Final submission and approval checklist
 
-[Original hand-in instructions](../../ASSIGNMENT_README.md#9-what-to-hand-in) · [GitHub guide](../../GITHUB_GUIDE.md) · [Grading matrix](../../implementation_plan/15_REQUIREMENT_COMPLETION.md)
+Original hand-in instructions · GitHub guide · [Grading matrix](../../implementation_plan/15_REQUIREMENT_COMPLETION.md)
 
 - [x] Project README, environment example, startup, mode boundaries and local reproduction instructions.
 - [x] Architecture diagram, module map, policy v1.0, O1–O11, evidence references and limitations.
@@ -60,7 +60,7 @@ The approved nine-case mock run completed. EN 3/3, Malay 3/3 and Manglish 1/3 fi
 
 ## Financial effect test eligibility review
 
-Since 12 December the agent sends A-04 `propose_action` for a customer-confirmed, still-pending payment that the policy allows; a reviewer's approval can place the hold. No other effect-capable operation is eligible. The original URS requires case-bound verification, authoritative incident evidence, policy eligibility and attributable authority before an applicable operation. The public interfaces document tool parameters and possible delivery but do not establish the missing joins. The following are separately gated proposals, not instructions to execute. [URS §§3.1, 5.2 and Annex A](../../capstone4_user_requirements.docx) · [Supported tools](../interfaces.md#3-tools-your-agent-calls)
+Since 12 December the agent sends A-04 `propose_action` for a customer-confirmed, still-pending payment that the policy allows; a reviewer's approval can place the hold. No other effect-capable operation is eligible. The original URS requires case-bound verification, authoritative incident evidence, policy eligibility and attributable authority before an applicable operation. The public interfaces document tool parameters and possible delivery but do not establish the missing joins. The following are separately gated proposals, not instructions to execute. URS §§3.1, 5.2 and Annex A · [Supported tools](../interfaces.md#3-tools-your-agent-calls)
 
 | Documented operation and possible effect | Required evidence and approval | Reconciliation, audit and rollback limitation |
 |---|---|---|

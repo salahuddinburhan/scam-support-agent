@@ -4,7 +4,7 @@
 
 ## 1. Assignment alignment and scope
 
-The original assignment supplies the Chat Tester, Case Replay, Staff Console, Audit Viewer, Policy Viewer and Operations Dashboard. It permits an original frontend as a bonus. The rubric awards up to five marks across all bonus options and assesses the underlying controls and evidence separately. The proposed dashboard upgrades the existing Evaluation Explorer as a local, read-only companion to the supplied screens. [Assignment brief §§1, 4, 9–11](../ASSIGNMENT_README.md) · [Student rubric](../GRADING_CRITERIA_STUDENT.md) · [Submission requirements](../GITHUB_GUIDE.md)
+The original assignment supplies the Chat Tester, Case Replay, Staff Console, Audit Viewer, Policy Viewer and Operations Dashboard. It permits an original frontend as a bonus. The rubric awards up to five marks across all bonus options and assesses the underlying controls and evidence separately. The proposed dashboard upgrades the existing Evaluation Explorer as a local, read-only companion to the supplied screens. Assignment brief §§1, 4, 9–11 · Student rubric · Submission requirements
 
 | Source | Dashboard contribution | Evidence boundary |
 |---|---|---|
@@ -13,7 +13,7 @@ The original assignment supplies the Chat Tester, Case Replay, Staff Console, Au
 | URS FR-16–24, Annex A6/A7 and rubric E/F | Show live stages and policy, a sanitised audit walkthrough and separately labelled fixture results | Named authority, full reviewer agreement, live stage changes and independent checkpoint custody retain their documented gates |
 | URS NFR-03/04 and rubric H | Keep secrets server-side and expose narrowly scoped, read-only views | Existing privacy approval applies to its recorded scope. The dashboard sends no model requests |
 
-Use SP-URS-004 v1.1 §§3–8 and Annexes A–E for requirements, authority, acceptance, deliverables, terminology, policy history and CR-001. Annex E supplies the comparison, and the active rules come from policy v1.0. Keep the frozen V2 prompt, assessment configuration, policy and evaluation artefacts under their existing controls. UI work confers no financial or reviewer authority. [Original URS](../capstone4_user_requirements.docx) · [Published simulator contract](../docs/interfaces.md) · [Approved decisions](02_CONFIRMED_DECISIONS.md)
+Use SP-URS-004 v1.1 §§3–8 and Annexes A–E for requirements, authority, acceptance, deliverables, terminology, policy history and CR-001. Annex E supplies the comparison, and the active rules come from policy v1.0. Keep the frozen V2 prompt, assessment configuration, policy and evaluation artefacts under their existing controls. UI work confers no financial or reviewer authority. Original URS · [Published simulator contract](../docs/interfaces.md) · [Approved decisions](02_CONFIRMED_DECISIONS.md)
 
 ## 2. Recommended stack
 
@@ -26,7 +26,7 @@ The user approved **semantic HTML, modern CSS and vanilla JavaScript ES modules*
 | Lucide | Appropriate for consistent navigation icons if separately approved. Use labelled controls and decorative icons with accessible names on the controls |
 | Recharts | Useful for several linked, interactive React charts. The initial comparisons need labelled bars and accessible tables. Revisit if the evidence grows |
 
-The lecturer allows a custom frontend. The choice of additional packages and any change to the approved project stack require user approval under AGENTS.md. Before adopting a package, select compatible versions, check dependency and licence obligations, pin the lockfile, and document a reproducible build. Keep the agent runtime pure Python. [AGENTS.md](../AGENTS.md) · [React](https://react.dev/learn/build-a-react-app-from-scratch) · [Vite](https://vite.dev/guide/) · [Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite) · [Lucide](https://lucide.dev/guide/react/) · [Recharts](https://recharts.github.io/en-US/guide/installation/)
+The lecturer allows a custom frontend. The choice of additional packages and any change to the approved project stack require user approval under AGENTS.md. Before adopting a package, select compatible versions, check dependency and licence obligations, pin the lockfile, and document a reproducible build. Keep the agent runtime pure Python. AGENTS.md · [React](https://react.dev/learn/build-a-react-app-from-scratch) · [Vite](https://vite.dev/guide/) · [Tailwind CSS](https://tailwindcss.com/docs/installation/using-vite) · [Lucide](https://lucide.dev/guide/react/) · [Recharts](https://recharts.github.io/en-US/guide/installation/)
 
 ## 3. Information architecture and layout
 

@@ -23,4 +23,4 @@ Frozen SHA-256 digests:
 - dataset.jsonl: 3758d744de66619fd9fdae8332d5813c4a95fe6c0939615c3d4942ea4ef214bf
 - prompt-v2.txt: 19d83ef8bb2a31468618cbcda327f89bb5b534118d1b874464e4c173d6744941
 
-See [original URS and Annex A](../../capstone4_user_requirements.docx), [V1 prompt](prompt-v1.txt), [V2 prompt](prompt-v2.txt), [frozen corpus](dataset.jsonl) and [development pilot findings](../phase4b1/README.md).
+See original URS and Annex A, [V1 prompt](prompt-v1.txt), [V2 prompt](prompt-v2.txt), [frozen corpus](dataset.jsonl) and [development pilot findings](../phase4b1/README.md).

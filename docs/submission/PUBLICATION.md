@@ -1,6 +1,6 @@
 # Publication review
 
-The assignment requires a public repository with MIT or Apache 2.0, a short video embedded in the README, run instructions, architecture, the project and a separate name/URL submission file. Check signed-out repository and video access before handing in. [Original brief §11](../../ASSIGNMENT_README.md#11-submit-through-github) · [GitHub guide](../../GITHUB_GUIDE.md#7-check-before-you-submit)
+The assignment requires a public repository with MIT or Apache 2.0, a short video embedded in the README, run instructions, architecture, the project and a separate name/URL submission file. Check signed-out repository and video access before handing in. Original brief §11 · GitHub guide
 
 | Material | Proposed release treatment |
 |---|---|

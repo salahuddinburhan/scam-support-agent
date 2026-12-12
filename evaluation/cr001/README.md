@@ -1,6 +1,6 @@
 # CR-001 developer comparison and recommendation
 
-**Recommendation: retain policy v1.0 and the ordinary A-04 autonomous threshold of 0.85.** The offline experiment shows where 0.80 expands eligibility. It supplies no evidence that those additional holds would protect genuine customers in time or meet Annex A9's wrongful-restriction tolerance. Keep the change request open for outcome evidence. No reviewer or Chief Compliance Officer decision has been made. [Annex E and A9](../../capstone4_user_requirements.docx) · [Original assignment instructions](../../ASSIGNMENT_README.md#open-change-request-cr-001)
+**Recommendation: retain policy v1.0 and the ordinary A-04 autonomous threshold of 0.85.** The offline experiment shows where 0.80 expands eligibility. It supplies no evidence that those additional holds would protect genuine customers in time or meet Annex A9's wrongful-restriction tolerance. Keep the change request open for outcome evidence. No reviewer or Chief Compliance Officer decision has been made. Annex E and A9 · Original assignment instructions
 
 | Authored paired case decision | v1.0 at 0.85 | Candidate at 0.80 |
 |---|---:|---:|
